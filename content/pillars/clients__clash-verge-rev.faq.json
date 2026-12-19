@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Clash Verge Rev 的官方上游下载入口是什么，它自带免费节点吗？",
+    "answer": "根据客户端知识库 SRC-05 记录，Clash Verge Rev 的官方上游仓库是 https://github.com/clash-verge-rev/clash-verge-rev（查阅备注 2026-12-09，状态 needs_verification）。它只是一款开源桌面图形客户端，本身不附送任何跨境节点、流量或机场订阅；任何宣称“内置永久免费节点/破解版”的安装包均属伪造风险。"
+  },
+  {
+    "question": "Clash Verge Rev 和已停更的 Clash for Windows、Clash Party、Clash Nyanpasu 有什么区别？",
+    "answer": "Clash for Windows（CFW）是已停止维护的历史桌面软件；Clash Verge Rev、Clash Nyanpasu 与 Clash Party（原常用名 Mihomo Party，现保留为别名）则是各自独立维护的社区开源桌面客户端，界面实现、配置目录、覆写方式与发行包互不通用，不可混用目录直接覆盖。"
+  },
+  {
+    "question": "为什么 Clash Verge Rev 界面白屏了，但浏览器有时还能继续走代理？",
+    "answer": "因为它采用 Tauri + 系统 WebView 外壳（Windows 用 WebView2、macOS 用 WKWebView、Linux 用 WebKitGTK）与独立 Mihomo Sidecar 内核进程分离的架构。界面白屏通常是前端渲染层或 WebView2 运行时异常，而负责真正转发流量的 Mihomo 内核仍在后台独立运行。"
+  },
+  {
+    "question": "系统代理（System Proxy）、Service Mode 和 TUN 模式分别有什么区别？",
+    "answer": "系统代理只修改 OS 代理设置，仅覆盖遵循系统代理的浏览器和部分桌面应用；TUN 模式创建虚拟网卡并接管路由表，可覆盖命令行、游戏和不支持代理设置的程序；Service Mode 则是辅助提权守护进程，用于在不开管理员窗口的情况下代内核拉起 TUN，本身不决定代理规则。"
+  },
+  {
+    "question": "为什么不建议同时开启 Clash Verge Rev TUN 和企业 VPN 或另一款代理客户端的 TUN？",
+    "answer": "两个虚拟网卡模式会同时修改操作系统默认路由表和 DNS 解析路径，产生严重的路由抢占与环路冲突，轻则内网资源断连或网页超时，重则整机失联。同一时刻仅应保留一个活跃的 TUN 接管，并在覆写中排除公司内网与局域网网段。"
+  },
+  {
+    "question": "为什么直接修改导入的机场订阅 YAML 后，过一天配置全被还原了？",
+    "answer": "因为远端订阅自动刷新时会用服务端返回的最新 YAML 覆盖本地缓存源文件。正确做法是将个人自定义规则、fake-ip-filter 和 DNS 加固放进本地 Merge（YAML 合并覆写）或 Script（JavaScript 脚本覆写）中，让本地增强层在每次订阅更新后自动叠加。"
+  },
+  {
+    "question": "Clash YAML 订阅导入不报错，但节点列表变空或数量明显变少，该先查什么？",
+    "answer": "优先排查两项：第一，当前订阅是否混入了旧版内核不支持的新协议（如 VLESS REALITY、Hysteria 2、SS-2022 或较新的 AnyTLS，如光速云待复核记录 gsy-20260819-23 中出现的 VLESS/AnyTLS 字段），检查 Mihomo 内核版本是否过旧；第二，先禁用全部本地 Merge/Script 覆写做纯净对照，确认是否脚本误删了 proxies 数组。"
+  },
+  {
+    "question": "从旧版 Clash for Windows 迁到 Clash Verge Rev 后，命令行 git 或 curl 报错怎么处理？",
+    "answer": "这通常源于端口差异：旧版 CFW 常用 7890，而 Clash Verge Rev 常见默认 mixed-port 为 7897。先核对当前客户端监听端口，再同步更新终端环境变量（HTTP_PROXY/HTTPS_PROXY）、.gitconfig、.npmrc 或浏览器扩展里的硬编码端口，或按需在客户端内统一调整监听端口。"
+  },
+  {
+    "question": "Windows 上 Clash Verge Rev 提示 Service Mode 安装或启动失败怎么办？",
+    "answer": "先确认客户端源自官方仓库，然后依次检查：是否通过了管理员提权弹窗、杀毒软件是否拦截或隔离了辅助服务文件、升级前是否残留旧版本僵尸服务。建议先在软件内卸载旧服务并彻底退出相关进程，再重新安装服务并检查安全软件拦截日志。"
+  },
+  {
+    "question": "配置里的 external-controller 和 secret 应该如何设置才安全？",
+    "answer": "external-controller 必须严格绑定在本地回环地址 127.0.0.1:<端口>，严禁在未保护的局域网或公共 Wi-Fi 下写成 0.0.0.0:<端口>，同时应配置足够长度的随机 secret 密钥。否则同一局域网下的任意设备都能直接读取节点信息、查看连接记录甚至远程篡改分流规则。"
+  },
+  {
+    "question": "本站 34 家机场品牌里，哪些能确定用于 Clash Verge Rev？",
+    "answer": "按 data/brands/brands.json 当前字段统计，客户端字段明确提及 Clash 的共有 3 家（仅代表资料字段覆盖情况，不代表市场上仅这 3 家支持 Clash）：光速云（C 级，细节待核实）、小明 Cloud（C 级，细节待核实）与快狸（D 级，仅限一次性订阅，当前价格表无一次性档故普通月付不可判支持）。F 级 5 家（隐形人、灵猫网络、SOGO云、闪跃、全球云）明确仅限专属客户端无订阅链接，E 级 2 家（无忧链接、Firefly）描述冲突待核实。"
+  },
+  {
+    "question": "升级 Clash Verge Rev 或 Mihomo 内核前应该备份哪些东西？",
+    "answer": "至少备份 6 项：当前主程序与 Mihomo 内核版本号及旧安装包、脱敏保存到密码管理器的订阅 URL、本地自定义 YAML 与 Merge/Script 覆写文件、关键开关状态截图（系统代理/TUN/Service Mode/监听端口）、依赖该端口的外部工具配置（终端环境变量/Git/IDE）以及确保当前无不可中断任务。升级后应保留旧备份观察 3 至 7 天。"
+  }
+]

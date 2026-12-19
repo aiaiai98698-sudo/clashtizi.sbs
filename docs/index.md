@@ -1,0 +1,7 @@
+---
+layout: "home"
+seoTitle: "clash梯子 - Clash客户端、机场推荐与订阅兼容性指南"
+description: "查询Windows、macOS、Android、iPhone及路由器适用的Clash客户端，比较机场订阅条件、品牌套餐与设备限制，查看使用教程、故障排查和可追溯的研究资料。"
+jsonLd: [{"@context":"https://schema.org","@type":"WebSite","name":"clash梯子","alternateName":"CLASH TIZI","url":"https://clashtizi.sbs/","inLanguage":"zh-CN","description":"先看设备，再选订阅。Clash客户端、设备适配、订阅兼容性与机场品牌研究平台。"},{"@context":"https://schema.org","@type":"Organization","name":"clash梯子","url":"https://clashtizi.sbs/","logo":"https://clashtizi.sbs/logo.svg"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"光速云支持Clash吗？","acceptedAnswer":{"@type":"Answer","text":"光速云提供的品牌资料明确提及Clash和Shadowrocket，并同时提供自研客户端。但具体套餐、操作系统、客户端版本及配置格式仍需分别核实，当前没有覆盖全部版本的本站独立安装实测。"}},{"@type":"Question","name":"快狸月付套餐可以使用Clash吗？","acceptedAnswer":{"@type":"Answer","text":"不能据此认定支持。当前资料将快狸的Clash与Shadowrocket支持明确限定在一次性订阅范围，普通月付档不能直接视为支持，且现有清单缺少对应的一次性价格表。"}},{"@type":"Question","name":"购买机场后还需要单独购买客户端吗？","acceptedAnswer":{"@type":"Answer","text":"机场订阅提供网络服务权益，客户端承担配置和连接管理。部分客户端开源免费（如Clash Verge Rev、FlClash），部分iOS/macOS商店软件需独立一次性授权（如Shadowrocket、Stash）。"}},{"@type":"Question","name":"34家机场里真的只有3家支持Clash吗？","acceptedAnswer":{"@type":"Answer","text":"不是。当前“客户端字段明确提及Clash”的3家（光速云、快狸、小明 Cloud）仅代表现有原始资料字段的覆盖情况，绝不等于市场上只有这三家支持Clash。"}},{"@type":"Question","name":"本站展示的测速截图可以直接用来排名吗？","acceptedAnswer":{"@type":"Answer","text":"不能。2026-08-11批次16张测速图与其他历史截图测试时间、后端带宽及协议不完全一致，均标记为review-required历史单日快照，不用于跨品牌严格排名，也不证明长期稳定或全部解锁。"}}]}]
+---
+# 先看设备，再选订阅。

@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Clash Mi 和 Karing 是同一个团队的项目吗？二者有什么区别？",
+    "answer": "依据本站 clients.json（SRC-05）记录，Clash Mi 官方仓库为 KaringX/clashmi，Karing 官方仓库为 KaringX/karing，两者同属 KaringX 组织。核心区别在于内核与配置路线：Clash Mi 专注 Mihomo 内核与 YAML 配置，更适合习惯标准 Clash 订阅的用户；Karing 专注 sing-box 内核并支持多订阅聚合与 Clash/sing-box 路由规则。"
+  },
+  {
+    "question": "Clash Mi 支持哪些操作系统？",
+    "answer": "依据 SRC-05 于 2026-12-09 的资料核对，Clash Mi 项目说明明确覆盖五类平台：Windows、Android、iOS/iPadOS、macOS 与 Linux。但具体每个版本的发布包格式、商店上架状态与最低系统版本要求，仍须以官方仓库当前 Release 及对应商店页面为准。"
+  },
+  {
+    "question": "在 iPhone 或 iPad 上下载 Clash Mi 需要多少钱？可以使用共享 Apple ID 吗？",
+    "answer": "本站不编造任何地区 App Store 的实时价格，具体是否免费、收费或含内购均须以你所在合规地区官方商店实时页面为准。强烈不建议使用网上购买或公开张贴的共享 Apple ID，尤其切勿登录系统主 iCloud 账户，否则存在设备被远程锁死、隐私泄露以及后续无法安全更新内核漏洞版本的严重风险。"
+  },
+  {
+    "question": "Clash Mi 和 FlClash、Clash Verge Rev 怎么选？",
+    "answer": "三者都围绕 Mihomo/ClashMeta 与 YAML 配置生态，最直观的分水岭是设备范围：如果主力设备包含 iPhone 或 iPad 并希望五端尽量统一体验，优先考虑 Clash Mi；如果没有 iOS 需求且需要覆盖 Windows、Android、macOS、Linux 四端，可重点对比 FlClash；如果只用三大桌面系统并偏好重度脚本覆写工作台，可优先对比 Clash Verge Rev。"
+  },
+  {
+    "question": "Clash Mi 支持 VLESS/REALITY、Hysteria 2 和 AnyTLS 吗？",
+    "answer": "Clash Mi 档案记录使用 Mihomo 内核，相较于停更的旧版原版 Clash 更适配新型传输协议，但具体是否支持 VLESS/REALITY、Hysteria 2 或较新的 AnyTLS（如光速云 2026-08-19 review-required 快照截图字段所示），严格取决于你安装的发行版内置内核版本号。若导入后发现新协议节点缺失，应先升级客户端至较新版本再更新订阅。"
+  },
+  {
+    "question": "为什么 Clash Mi 在 iOS/iPadOS 上偶尔会无声断开或闪退？",
+    "answer": "在 iOS/iPadOS 上，后台运行 VPN 隧道的 Network Extension（Packet Tunnel Provider）是受系统 Jetsam 严格内存限制的独立进程。如果在 iPhone 上照搬桌面端超大的 geoip/geosite 数据库、大量第三方规则集、高频并发探测或长期开启 debug 日志，很容易触顶被系统静默回收。对策是给 iOS 单独精简规则集并保持常规日志级别。"
+  },
+  {
+    "question": "导入订阅时报错或节点列表为空，是不是 YAML 和 Base64 格式弄混了？",
+    "answer": "非常常见。Clash Mi 记录的核心配置格式为 YAML。如果机场默认下发的是 V2Ray 通用 Base64 字符串或网页验证页而非包含 proxies: 区块的 YAML 文本，就会导致解析失败或空节点。请在本地编辑器脱敏检查拉取内容，优先回机场后台复制 Clash/Mihomo 专用订阅链接，勿把私密订阅丢进不明在线转换网站。"
+  },
+  {
+    "question": "在 Android 上运行 Clash Mi 为什么不能同时开公司 VPN 或 Tailscale？",
+    "answer": "这是 Android 操作系统的硬性约束：普通无 Root 环境下，同一个用户空间同一时刻最多只允许 1 个活跃的 VpnService 槽位。后启动的 VPN 类应用（企业 SSL VPN、Tailscale、ZeroTier 或本地 VPN 广告拦截器）会直接顶掉 Clash Mi 的连接。日常需按场景手动切换，或将部分需求下沉到家庭软路由网关。"
+  },
+  {
+    "question": "只用 Clash Mi 的基础设置够用吗？什么时候需要调整进阶选项？",
+    "answer": "对于绝大多数日常用户，保持“规则模式（Rule）+ 默认安全 DNS + 低频自动更新 + 精简规则集”的基础状态最稳定也最省心。仅在终端 CLI/SSH 需要透明接管（桌面端开启 TUN 并绕过私网）、排查内网域名解析冲突（微调 fake-ip-filter）或处理特定节点规则时，才按“一次只动一项、改前先备份”原则调整进阶设置。"
+  },
+  {
+    "question": "Hysteria 2 节点在 Wi-Fi 上正常、切到 5G 蜂窝网络就断流怎么解决？",
+    "answer": "Hysteria 2 基于 QUIC（UDP）传输，受运营商 UDP QoS 或防火墙策略影响明显，同时 Wi-Fi 切 5G 会引起出口 IP 与 MTU 变化导致旧会话半开假死。可先短暂停顿或重连一次；如果蜂窝网络下持续仅 Hysteria 2 丢包，建议切换测试同一订阅内的 TCP 协议节点（如 VLESS、Trojan 或 Shadowsocks）。"
+  },
+  {
+    "question": "资料库中是不是只有 3 家机场支持 Clash Mi？快狸普通月付能用吗？",
+    "answer": "不是。资料库 34 家品牌中“客户端字段明确提及 Clash”的 3 家（光速云、小明 Cloud、快狸）仅代表当前资料字段覆盖情况，不代表市场上仅这 3 家支持 Clash。面向 Clash Mi 的矩阵中，光速云与小明 Cloud 为 C 级；快狸为 D 级，Clash/Shadowrocket 仅限一次性订阅且当前缺一次性价格表，普通月付套餐不能判为支持 Clash Mi。"
+  },
+  {
+    "question": "隐形人、灵猫网络、SOGO云、闪跃、全球云、无忧链接、Firefly 能不能导入 Clash Mi？",
+    "answer": "隐形人、灵猫网络、SOGO云、闪跃、全球云这 5 家均为 F 级，资料明确采用专属客户端登录且不提供订阅链接，不能导入 Clash Mi。无忧链接与 Firefly 为 E 级，原始正文与汇总/宣传说法存在冲突，在获得商家书面核实前同样不应按支持 Clash Mi 下单。"
+  }
+]

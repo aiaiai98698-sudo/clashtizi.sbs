@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Apple Silicon（M1–M4）Mac 下载了 Intel（x86_64）版 Clash 客户端会怎样？",
+    "answer": "虽然 macOS 可以通过 Rosetta 2 转译启动部分 x86_64 应用，但代理客户端常包含后台内核与特权 Helper 守护进程，架构混用会增加功耗、引发 Helper 签名或 IPC 通信失败，甚至在系统升级后导致 TUN 无法启动。M1–M4 用户应优先下载原生 arm64 或 Universal 通用二进制安装包，并用 uname -m 与 sysctl -n sysctl.proc_translated 复核。"
+  },
+  {
+    "question": "macOS 提示“无法验证开发者”或“已损坏，无法打开”时，需要关闭 SIP 吗？",
+    "answer": "绝对不需要，也不应该关闭 SIP（系统完整性保护）或全局关闭 Gatekeeper。正确做法是先核对安装包是否来自官方 GitHub Release 或官网直链并比对 SHA-256 摘要；在确认文件未被篡改的前提下，优先通过“系统设置 → 隐私与安全性”点击“仍要打开”，或仅针对该单个 .app 执行 xattr -d com.apple.quarantine 移除隔离属性。若摘要不一致，应立即删除文件。"
+  },
+  {
+    "question": "Surge Mac 可以在 Mac App Store 里直接搜索购买吗？",
+    "answer": "不可以。依据本站 SRC-05 对官方购买 FAQ 的核对记录，Surge Mac 并非通过 Mac App Store 分发，而是通过官方网站发布说明与独立授权渠道提供。在 Mac App Store 中若看到同名疑似应用，应警惕混淆；另外需注意 Surge Mac 与 iOS 端的 Surge 5 属于不同平台的独立授权，不要默认买一次双端通用。"
+  },
+  {
+    "question": "为什么 Safari 和 Chrome 已经可以正常访问海外网页，但终端 curl、git、brew 却超时？",
+    "answer": "因为 macOS 图形浏览器会自动读取系统偏好设置中的代理配置（可通过 scutil --proxy 查看），而 curl、git、brew、npm、pip 等命令行工具默认不读取系统代理。在未开启 TUN 或增强模式时，需要通过按需的 HTTP_PROXY、HTTPS_PROXY、ALL_PROXY（推荐使用 socks5h://）及 NO_PROXY 环境变量让终端流量走本地代理；注意 SSH 协议的 git 拉取不受 HTTP 代理环境变量控制。"
+  },
+  {
+    "question": "macOS 上系统代理、TUN 模式和 Network Extension 增强模式该怎么选？",
+    "answer": "日常仅以浏览器和常见图形软件为主时，优先使用系统代理，资源开销低且对局域网与开发端口干扰最小；需要让终端 CLI、Git、Docker、UDP 游戏或非代理感知应用走分流规则时，再启用 TUN 模式或 Network Extension 增强模式。同时启用时应把 localhost、127.0.0.1 及内网网段加入绕过列表，并清除多余的终端代理环境变量。"
+  },
+  {
+    "question": "强制退出或崩溃后，为什么 Mac 上的浏览器全部打不开网页了？",
+    "answer": "这是系统代理残留导致的典型故障：客户端异常退出前没来得及将 macOS 网络偏好中的 HTTP/HTTPS/SOCKS 代理还原为关闭状态，导致浏览器持续把请求发送到已经停止监听的本地端口。执行 scutil --proxy 可确认是否残留，只需重新正常打开并退出客户端一次，或在“系统设置 → 网络 → 详情 → 代理”中手动关闭残留开关即可恢复。"
+  },
+  {
+    "question": "从旧教程点进 chen08209/FlClash 或搜到 Mihomo Party，安全吗？",
+    "answer": "依据本站 SRC-05 于 2026-12-09 的入口核查，FlClash 原仓库 chen08209/FlClash 已跳转至 concord-net/FlClash；Clash Party 的旧名称为 Mihomo Party，官方仓库为 mihomo-party-org/clash-party。实际下载前务必确认浏览器最终落地的组织名与官方仓库一致，避免误入利用历史名称创建的第三方仿冒仓库。"
+  },
+  {
+    "question": "macOS 资料库里 34 家机场是不是只有 3 家支持 Clash？",
+    "answer": "不是。当前客户端字段明确提及 Clash 的 3 家（光速云、快狸、小明 Cloud）仅代表现有原始资料字段的覆盖情况，绝不代表市场上仅这 3 家支持 Clash。资料库中还有大佬云、速界、光年梯、可信云等 C 级品牌提及支持第三方订阅但未点名软件，以及 16 家现行 G 级待核实品牌；购买前应以对应套餐的实时说明为准。"
+  },
+  {
+    "question": "快狸和光速云的套餐都能直接导入 macOS 的 Clash Verge Rev 吗？",
+    "answer": "不能一概而论。光速云为 C 级，资料明确提及自研客户端及 Clash、Shadowrocket，但具体 macOS 版本、协议及各套餐权限仍待核实（另含推广链接与待核验说明）。快狸为 D 级，资料明确将 Clash 与 Shadowrocket 支持限定在一次性订阅范围，普通月付档不能直接判定支持，且现有价格清单缺少一次性套餐表。"
+  },
+  {
+    "question": "为什么隐形人、灵猫网络、SOGO云、闪跃和全球云不能导入 Clash 客户端？",
+    "answer": "依据本站当前资料核对，这 5 家品牌均为 F 级，资料明确标注为仅限专属客户端登录且不提供第三方订阅链接。因此它们不能直接导入 Clash Verge Rev、FlClash、v2rayN、Surge Mac 或 SFM；若在 macOS 上考虑这类品牌，需要重点核验其自有 macOS 安装包的芯片架构支持、开发者签名与更新频率。"
+  },
+  {
+    "question": "为什么 Mac 合盖休眠唤醒或换了酒店 Wi-Fi 后，代理显示连接却无法上网？",
+    "answer": "常见原因有两类：一是休眠唤醒后底层 utun 虚拟网卡路由或旧连接池未及时重建，可通过短暂切换一次连接或重开 TUN 解决；二是连接酒店/公司 Wi-Fi 时，Fake-IP DNS 劫持或全局 TUN 阻断了网页认证（Captive Portal）跳转，应先关闭代理完成认证，再重新开启连接。"
+  },
+  {
+    "question": "从 Intel Mac 换到 Apple Silicon 新 Mac 时，应该直接用迁移助理搬运代理客户端吗？",
+    "answer": "不建议直接搬运旧客户端二进制与特权 Helper。正确做法是只导出并安全备份自定义的规则覆写、策略组逻辑（订阅链接需加密妥善保管，勿明文放入公开仓库），在新机上从官方源重新下载 arm64 或 Universal 版安装包，并在重新授权后验证系统代理、DNS 与 TUN 模式，同时避免残留两个代理客户端互相抢占端口。"
+  }
+]

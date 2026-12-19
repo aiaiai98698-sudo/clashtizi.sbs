@@ -1,0 +1,7380 @@
+[
+  {
+    "compatibilityId": "cmp-guangsuyun-clash-verge-rev",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "brand_documented",
+    "supportStatus": "C",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料明确提及Clash；具体系统、客户端版本与各套餐权限仍待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangsuyun-flclash",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "brand_documented",
+    "supportStatus": "C",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料明确提及Clash；具体系统、客户端版本与各套餐权限仍待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangsuyun-clash-mi",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "brand_documented",
+    "supportStatus": "C",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料明确提及Clash；具体系统、客户端版本与各套餐权限仍待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangsuyun-v2rayn",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "缺少该具体客户端的明确品牌资料记录，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangsuyun-v2rayng",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "缺少该具体客户端的明确品牌资料记录，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangsuyun-shadowrocket",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "brand_documented",
+    "supportStatus": "C",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料明确提及Shadowrocket；具体系统、客户端版本与各套餐权限仍待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangsuyun-stash",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "缺少该具体客户端的明确品牌资料记录，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangsuyun-sing-box-android",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "缺少该具体客户端的明确品牌资料记录，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangsuyun-hiddify",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "缺少该具体客户端的明确品牌资料记录，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangsuyun-karing",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "缺少该具体客户端的明确品牌资料记录，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangsuyun-openclash",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "brand_documented",
+    "supportStatus": "C",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料明确提及Clash；具体系统、客户端版本与各套餐权限仍待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-clash-verge-rev",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-flclash",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-clash-mi",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-v2rayn",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-v2rayng",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-shadowrocket",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-stash",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-sing-box-android",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-hiddify",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-karing",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-twilight-openclash",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-clash-verge-rev",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-flclash",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-clash-mi",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-v2rayn",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-v2rayng",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-shadowrocket",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-stash",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-sing-box-android",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-hiddify",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-karing",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flycat-openclash",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-clash-verge-rev",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-flclash",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-clash-mi",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-v2rayn",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-v2rayng",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-shadowrocket",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-stash",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-sing-box-android",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-hiddify",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-karing",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-breezenet-openclash",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-clash-verge-rev",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-flclash",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-clash-mi",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-v2rayn",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-v2rayng",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-shadowrocket",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-stash",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-sing-box-android",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-hiddify",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-karing",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-dalaoyun-openclash",
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-clash-verge-rev",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-flclash",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-clash-mi",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-v2rayn",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-v2rayng",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-shadowrocket",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-stash",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-sing-box-android",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-hiddify",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-karing",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xingdaomeng-openclash",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-clash-verge-rev",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-flclash",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-clash-mi",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-v2rayn",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-v2rayng",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-shadowrocket",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-stash",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-sing-box-android",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-hiddify",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-karing",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-jilianyun-openclash",
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-clash-verge-rev",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-flclash",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-clash-mi",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-v2rayn",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-v2rayng",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-shadowrocket",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-stash",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-sing-box-android",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-hiddify",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-karing",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-speedworld-openclash",
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-clash-verge-rev",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-flclash",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-clash-mi",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-v2rayn",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-v2rayng",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-shadowrocket",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-stash",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-sing-box-android",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-hiddify",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-karing",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-invisible-openclash",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-clash-verge-rev",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-flclash",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-clash-mi",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-v2rayn",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-v2rayng",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-shadowrocket",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-stash",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-sing-box-android",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-hiddify",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-karing",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-u1s1-openclash",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-clash-verge-rev",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-flclash",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-clash-mi",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-v2rayn",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-v2rayng",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-shadowrocket",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-stash",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-sing-box-android",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-hiddify",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-karing",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-weitu-openclash",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-clash-verge-rev",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-flclash",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-clash-mi",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-v2rayn",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-v2rayng",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-shadowrocket",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-stash",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-sing-box-android",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-hiddify",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-karing",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-guangnianti-openclash",
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-clash-verge-rev",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "one_time_only",
+    "supportStatus": "D",
+    "evidenceType": "vendor_text_audit",
+    "reason": "原资料限定Clash与Shadowrocket仅支持一次性订阅；普通月付档不能据此认定支持，且当前缺一次性价格表。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-flclash",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "one_time_only",
+    "supportStatus": "D",
+    "evidenceType": "vendor_text_audit",
+    "reason": "原资料限定Clash与Shadowrocket仅支持一次性订阅；普通月付档不能据此认定支持，且当前缺一次性价格表。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-clash-mi",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "one_time_only",
+    "supportStatus": "D",
+    "evidenceType": "vendor_text_audit",
+    "reason": "原资料限定Clash与Shadowrocket仅支持一次性订阅；普通月付档不能据此认定支持，且当前缺一次性价格表。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-v2rayn",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料仅明确提及Clash与Shadowrocket一次性订阅限制，其他客户端未说明。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-v2rayng",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料仅明确提及Clash与Shadowrocket一次性订阅限制，其他客户端未说明。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-shadowrocket",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "one_time_only",
+    "supportStatus": "D",
+    "evidenceType": "vendor_text_audit",
+    "reason": "原资料限定Clash与Shadowrocket仅支持一次性订阅；普通月付档不能据此认定支持，且当前缺一次性价格表。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-stash",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料仅明确提及Clash与Shadowrocket一次性订阅限制，其他客户端未说明。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-sing-box-android",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料仅明确提及Clash与Shadowrocket一次性订阅限制，其他客户端未说明。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-hiddify",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料仅明确提及Clash与Shadowrocket一次性订阅限制，其他客户端未说明。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-karing",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料仅明确提及Clash与Shadowrocket一次性订阅限制，其他客户端未说明。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kuaili-openclash",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "one_time_only",
+    "supportStatus": "D",
+    "evidenceType": "vendor_text_audit",
+    "reason": "原资料限定Clash与Shadowrocket仅支持一次性订阅；普通月付档不能据此认定支持，且当前缺一次性价格表。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-clash-verge-rev",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-flclash",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-clash-mi",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-v2rayn",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-v2rayng",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-shadowrocket",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-stash",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-sing-box-android",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-hiddify",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-karing",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-ermaoyun-openclash",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-clash-verge-rev",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-flclash",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-clash-mi",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-v2rayn",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-v2rayng",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-shadowrocket",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-stash",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-sing-box-android",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-hiddify",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-karing",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-roxi-openclash",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-clash-verge-rev",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "brand_documented",
+    "supportStatus": "C",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料明确提及Clash；具体系统、客户端版本与各套餐权限仍待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-flclash",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "brand_documented",
+    "supportStatus": "C",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料明确提及Clash；具体系统、客户端版本与各套餐权限仍待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-clash-mi",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "brand_documented",
+    "supportStatus": "C",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料明确提及Clash；具体系统、客户端版本与各套餐权限仍待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-v2rayn",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-v2rayng",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-shadowrocket",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "brand_documented",
+    "supportStatus": "C",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料明确提及Shadowrocket；具体系统、客户端版本与各套餐权限仍待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-stash",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-sing-box-android",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-hiddify",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-karing",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-xiaoming-cloud-openclash",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "brand_documented",
+    "supportStatus": "C",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料明确提及Clash；具体系统、客户端版本与各套餐权限仍待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-clash-verge-rev",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-flclash",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-clash-mi",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-v2rayn",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-v2rayng",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-shadowrocket",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-stash",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-sing-box-android",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-hiddify",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-karing",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-worryfree-openclash",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "无忧链接原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-clash-verge-rev",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-flclash",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-clash-mi",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-v2rayn",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-v2rayng",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-shadowrocket",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-stash",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-sing-box-android",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-hiddify",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-karing",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-firefly-openclash",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "conflict",
+    "supportStatus": "E",
+    "evidenceType": "vendor_text_audit",
+    "reason": "Firefly原始资料正文与汇总描述存在冲突，不能自动确认支持第三方订阅，须核实后再用。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-clash-verge-rev",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-flclash",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-clash-mi",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-v2rayn",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-v2rayng",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-shadowrocket",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-stash",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-sing-box-android",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-hiddify",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-karing",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yuzoucloud-openclash",
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-clash-verge-rev",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-flclash",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-clash-mi",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-v2rayn",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-v2rayng",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-shadowrocket",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-stash",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-sing-box-android",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-hiddify",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-karing",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-civetnet-openclash",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-clash-verge-rev",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-flclash",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-clash-mi",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-v2rayn",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-v2rayng",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-shadowrocket",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-stash",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-sing-box-android",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-hiddify",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-karing",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yifanyun-openclash",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-clash-verge-rev",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-flclash",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-clash-mi",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-v2rayn",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-v2rayng",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-shadowrocket",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-stash",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-sing-box-android",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-hiddify",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-karing",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-sogoyun-openclash",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-clash-verge-rev",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-flclash",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-clash-mi",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-v2rayn",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-v2rayng",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-shadowrocket",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-stash",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-sing-box-android",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-hiddify",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-karing",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-kexinyun-openclash",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "third_party_mentioned",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "品牌资料提及第三方订阅，但未点名该具体客户端及对应版本，保持待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-clash-verge-rev",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-flclash",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-clash-mi",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-v2rayn",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-v2rayng",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-shadowrocket",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-stash",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-sing-box-android",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-hiddify",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-karing",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-flashleap-openclash",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-clash-verge-rev",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-flclash",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-clash-mi",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-v2rayn",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-v2rayng",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-shadowrocket",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-stash",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-sing-box-android",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-hiddify",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-karing",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-globalcloud-openclash",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "no_third_party_subscription",
+    "supportStatus": "F",
+    "evidenceType": "vendor_text_audit",
+    "reason": "品牌资料注明专属/自研客户端登录且不提供订阅链接，第三方客户端判定不支持。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-clash-verge-rev",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-flclash",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-clash-mi",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-v2rayn",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-v2rayng",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-shadowrocket",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-stash",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-sing-box-android",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-hiddify",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-karing",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shandianshu-openclash",
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-clash-verge-rev",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-flclash",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-clash-mi",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-v2rayn",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-v2rayng",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-shadowrocket",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-stash",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-sing-box-android",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-hiddify",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-karing",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-yunjiexian-openclash",
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-clash-verge-rev",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-flclash",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-clash-mi",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-v2rayn",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-v2rayng",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-shadowrocket",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-stash",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-sing-box-android",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-hiddify",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-karing",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-liulianyun-openclash",
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-clash-verge-rev",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-flclash",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-clash-mi",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-v2rayn",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-v2rayng",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-shadowrocket",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-stash",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-sing-box-android",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-hiddify",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-karing",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-shenxing-openclash",
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-clash-verge-rev",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-flclash",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-clash-mi",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-v2rayn",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-v2rayng",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-shadowrocket",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-stash",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-sing-box-android",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-hiddify",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-karing",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-huanqiuti-openclash",
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-clash-verge-rev",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-flclash",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-clash-mi",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-v2rayn",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-v2rayng",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-shadowrocket",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-stash",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-sing-box-android",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-hiddify",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-karing",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-tiziyun-openclash",
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "资料提及自研/专属客户端，但是否另提供第三方通用订阅待核实。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-clash-verge-rev",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-flclash",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-clash-mi",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-v2rayn",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-v2rayng",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-shadowrocket",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-stash",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-sing-box-android",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-hiddify",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-karing",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-lingdongcloud-openclash",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-clash-verge-rev",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-flclash",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-clash-mi",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-v2rayn",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-v2rayng",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-shadowrocket",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-stash",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-sing-box-android",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-hiddify",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-karing",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-wavenet-openclash",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-clash-verge-rev",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "clash-verge-rev",
+    "clientName": "Clash Verge Rev",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-flclash",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "flclash",
+    "clientName": "FlClash",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-clash-mi",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "clash-mi",
+    "clientName": "Clash Mi",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-v2rayn",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "v2rayn",
+    "clientName": "v2rayN",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-v2rayng",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "v2rayng",
+    "clientName": "v2rayNG",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-shadowrocket",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "shadowrocket",
+    "clientName": "Shadowrocket、小火箭",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-stash",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "stash",
+    "clientName": "Stash",
+    "platforms": [
+      "ios"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-sing-box-android",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "sing-box-android",
+    "clientName": "SFA、sing-box for Android",
+    "platforms": [
+      "android"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-hiddify",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "hiddify",
+    "clientName": "Hiddify、Hiddify App",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-karing",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "karing",
+    "clientName": "Karing",
+    "platforms": [
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "linux"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  },
+  {
+    "compatibilityId": "cmp-edgenova-openclash",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "planId": null,
+    "clientId": "openclash",
+    "clientName": "OpenClash",
+    "platforms": [
+      "router"
+    ],
+    "permissionType": "unknown",
+    "supportStatus": "G",
+    "evidenceType": "missing",
+    "reason": "当前资料未明确说明客户端与第三方订阅条件，保持待核实状态。",
+    "checkedAt": "2026-12-19",
+    "testedAt": null,
+    "reviewStatus": "needs_verification"
+  }
+]

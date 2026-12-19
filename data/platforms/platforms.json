@@ -1,0 +1,38 @@
+[
+  {
+    "id": "windows",
+    "name": "Windows",
+    "path": "/devices/windows/",
+    "desc": "桌面端主力系统，重点核对系统代理、TUN权限、CPU架构（x64/ARM64）与Mihomo内核版本。"
+  },
+  {
+    "id": "macos",
+    "name": "macOS",
+    "path": "/devices/macos/",
+    "desc": "区分 Apple Silicon (arm64) 与 Intel (x86_64)，留意系统网络扩展与代理配置备份。"
+  },
+  {
+    "id": "android",
+    "name": "Android",
+    "path": "/devices/android/",
+    "desc": "检查 Android 版本、APK ABI 架构、VPN 权限与后台保活策略。"
+  },
+  {
+    "id": "ios",
+    "name": "iPhone / iPad",
+    "path": "/devices/ios/",
+    "desc": "iOS生态需区分合法商店区域、软件一次性授权费用与机场订阅权益。"
+  },
+  {
+    "id": "linux",
+    "name": "Linux",
+    "path": "/devices/linux/",
+    "desc": "区分桌面发行版与无头环境，核对 AppImage/DEB/RPM 与权限配置。"
+  },
+  {
+    "id": "router",
+    "name": "路由器 (OpenWrt)",
+    "path": "/devices/router/",
+    "desc": "重点核对固件版本、firewall4/LuCI 依赖、闪存空间与配置回滚方案。"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "question": "五层实体解耦框架把代理连接拆成哪五个独立对象？",
+    "answer": "五个对象分别是：客户端 GUI 前端壳（交互与配置管理）、网络代理内核（Mihomo、Xray、sing-box、v2fly 等实际发包引擎）、代理传输协议（VLESS、Trojan、Shadowsocks、VMess、Hysteria 2、AnyTLS）、订阅与配置格式（Clash YAML、sing-box JSON、Base64 节点 URI 等）以及机场服务与套餐权益。把五层分开才能准确区分是界面故障、内核过旧、协议被限速、格式错配还是套餐根本未开放订阅。"
+  },
+  {
+    "question": "客户端知识库 SRC-05 收录的 28 款软件里，哪些附带免费节点或机场流量？",
+    "answer": "零款。资料库收录的全部 28 款客户端（无论开源免费还是付费商店应用）都只负责本地代理转发、规则分流与连接管理，本身不附送任何跨境节点、流量或机场订阅。节点与流量必须另行通过机场服务获取，切勿轻信宣称“破解版内置永久免费节点”的第三方安装包。"
+  },
+  {
+    "question": "哪些客户端真正同时覆盖 Windows、macOS、Linux、Android 与 iOS 五大终端？",
+    "answer": "按 data/clients/clients.json 的结构化平台标签统计，真正覆盖五大终端的共有 3 款：Hiddify（关联 Xray 与 sing-box）、Karing（关联 sing-box）以及 Clash Mi（关联 Mihomo）。FlClash 覆盖 Windows、macOS、Linux 与 Android 四端，不包含 iOS。各端实际发行包状态与功能完整度仍需按对应平台版本单独复核。"
+  },
+  {
+    "question": "28 款客户端中有哪些属于付费授权或含应用内购买？",
+    "answer": "结构化字段 licenseType 标为 paid_store_check 的共 4 款：Shadowrocket、Stash、Quantumult X 与 Surge Mac（其中 Surge Mac 官方购买 FAQ 明确其非 Mac App Store 分发）。此外，Surge 5（iOS）与 Potatso 虽基础字段标为 open_source_or_free_check，但商店资料均提示存在应用内购买或月付/年付/一次性购买选项。具体价格随区服与政策变化，请以官方页为准。"
+  },
+  {
+    "question": "NekoBox for Android 现在还能给新手机安装使用吗？",
+    "answer": "不建议。根据资料库 SRC-05 记录，原项目 MatsuriDayo/NekoBoxForAndroid 已于 2026-11-21 归档，同时存在同名 Google Play 版本被第三方控制的严重警示。新设备应避开该名称并改从官方渠道核验 Clash Meta for Android、FlClash、v2rayNG、Hiddify 或 SFA 等在维护项目，存量用户也应规划迁移。"
+  },
+  {
+    "question": "为什么部分旧教程里的 FlClash 或 Mihomo Party 名称与链接对不上？",
+    "answer": "因为上游项目发生了维护状态变更：FlClash 原仓库 chen08209/FlClash 在资料查阅时已跳转至 concord-net/FlClash；而原常用名 Mihomo Party 的项目已正式更名为 Clash Party（官方仓库 mihomo-party-org/clash-party，旧名仅保留为别名）。下载和排查时应以跳转或更名后的官方入口为准。"
+  },
+  {
+    "question": "“客户端字段明确提及 Clash 的有 3 家”是否说明市场上只有这 3 家机场支持 Clash？",
+    "answer": "不是。这 3 家（光速云 C 级、小明 Cloud C 级、快狸 D 级仅限一次性订阅）仅代表本站当前 34 家品牌资料的 clientSummary 字段覆盖情况，不代表市场上仅这 3 家支持 Clash。例如大佬云、速界、光年梯、可信云也提及了第三方订阅但未列出具体软件名，购买前仍需以品牌当前说明为准。"
+  },
+  {
+    "question": "为什么 Clash YAML、sing-box JSON 和 Base64 节点 URI 不能随意互换导入？",
+    "answer": "三者是完全不同的语法容器：Clash YAML 是面向 Mihomo/Clash 生态的缩进式完整配置，sing-box JSON 是强版本约束的结构化 JSON 配置，Base64 URI 则是逐行编码的单节点链接集合。把错配格式直接粘贴到仅支持另一种格式的解析器中会触发语法报错或节点为空，但这只说明格式不匹配，并不证明节点本身失效。"
+  },
+  {
+    "question": "订阅导入不报错但节点列表少了一截或为空，常见原因是什么？",
+    "answer": "最常见原因有三类：一是客户端关联内核版本过旧，无法解析订阅里混入的新协议（例如 VLESS REALITY、Hysteria 2、SS-2022 或较新的 AnyTLS）；二是机场下发的是 HTML 报错页/人机验证页而非有效配置；三是套餐本身属于 F 级专属客户端或 D 级条件限制，根本未下发兼容节点。排查时应先查看响应体开头文本与内核版本号。"
+  },
+  {
+    "question": "资料库中的 F 级品牌（如隐形人、灵猫网络、SOGO云、闪跃、全球云）能否用第三方客户端？",
+    "answer": "按现有资料记录不能直接导入。这 5 家品牌在原文中均明确仅支持专属客户端登录、不提供订阅链接，因此即使某些品牌宣称覆盖多个系统甚至软路由，也无法直接将节点导入 Clash Verge Rev、v2rayN、Shadowrocket 或 OpenClash。另需注意无忧链接与 Firefly 属于 E 级资料冲突状态，购买前须向客服核实。"
+  },
+  {
+    "question": "iOS 端获取付费代理客户端时，为什么严禁把共享 Apple ID 登录进系统 iCloud？",
+    "answer": "在系统设置主 iCloud 登录来源不明的共享账号，存在被恶意修改密码并远程开启“查找我的 iPhone”锁机勒索、以及个人照片和通讯录被同步泄露的严重安全风险，同时还可能随时失去后续应用更新权限。如需获取付费应用，应仅使用本人完全掌控的账号并通过合规方式自行购买。"
+  },
+  {
+    "question": "从旧客户端迁移到新客户端时，为什么不建议先卸载旧软件？",
+    "answer": "直接卸载会丢失现有订阅链接、本地覆写脚本、端口映射与 DNS 排障基准，一旦新客户端与当前网络环境或协议栈出现不兼容就会瞬间断网且无法回退。正确做法是先脱敏备份全部参数，桌面端错开监听端口并行校验（移动端受单 VPN 槽位限制需断开旧隧道再测新端），完成五类业务冒烟验收并稳定观察 3 至 7 天后再清理旧软件。"
+  }
+]

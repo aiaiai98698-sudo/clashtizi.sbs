@@ -1,0 +1,23 @@
+{
+  "totalBrands": 34,
+  "totalMatrixRelations": 374,
+  "gradeDistribution": {
+    "C": 10,
+    "G": 282,
+    "F": 55,
+    "D": 5,
+    "E": 22
+  },
+  "fakeTestedCount": 0,
+  "conflictBrands": [
+    "无忧链接",
+    "Firefly"
+  ],
+  "nativeOnlyBrands": [
+    "隐形人",
+    "灵猫网络",
+    "SOGO云",
+    "闪跃",
+    "全球云"
+  ]
+}

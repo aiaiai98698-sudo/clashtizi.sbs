@@ -1,0 +1,50 @@
+[
+  {
+    "question": "v2rayN 和 v2rayNG 是同一个软件吗？有官方安卓版 v2rayN 吗？",
+    "answer": "不是同一个软件，也没有官方“v2rayN 安卓版”。依据本站 SRC-05 记录，v2rayN 是面向 Windows、macOS 与 Linux 的桌面多核心管理客户端（官方仓库 2dust/v2rayN）；v2rayNG 才是面向 Android 的移动客户端（官方仓库 2dust/v2rayNG）。若在搜索结果中看到打着“v2rayN 安卓官方版”旗号的不明下载站，应警惕仿冒或二次打包风险。"
+  },
+  {
+    "question": "v2rayN 安装包需要单独装 .NET 吗？怎么选 x64 还是 arm64？",
+    "answer": "取决于发行包类型与电脑架构。主流 Intel/AMD 电脑选 x64，Apple Silicon Mac 或 Windows on ARM 电脑选 arm64，Linux 可先运行 uname -m 确认（x86_64 对应 x64，aarch64 对应 arm64）。Windows 上框架依赖版需本机安装对应版本 .NET Desktop Runtime，而自包含（Self-contained）版体积更大但免额外安装运行时。下载后请务必用 SHA-256 与官方 GitHub Release 校验值核对。"
+  },
+  {
+    "question": "v2rayN 里什么时候该用 Xray 核心，什么时候该用 sing-box 核心？",
+    "answer": "如果节点以 VLESS（含 REALITY/Vision）、VMess、Trojan 和传统 Shadowsocks 为主，Xray 核心支持成熟、排错资料丰富；如果订阅混用了 Hysteria 2、SS-2022、AnyTLS 或你需要桌面级完整的原生 TUN 与 DNS 分流能力，sing-box 核心往往覆盖面更广。关键是同时升级主程序与核心二进制版本，不要只更新界面外壳而保留旧内核。"
+  },
+  {
+    "question": "为什么把机场的 Clash YAML 订阅链接直接导入 v2rayN 会解析失败或节点为 0？",
+    "answer": "因为 Base64 节点 URI 列表、sing-box JSON 与 Clash YAML 是三种完全不同的配置语法。v2rayN 原生擅长解析 Base64 URI 列表与对应核心配置，把纯 Clash YAML 或服务器返回的 HTML 错误页当普通节点订阅拉取时，常见结果就是 0 个节点或解析报错。建议优先在机场后台切换通用/V2Ray/sing-box 订阅链接，或直接改用 Clash Verge Rev、FlClash 等原生支持 Clash YAML 的客户端。"
+  },
+  {
+    "question": "把订阅链接粘贴到网上的“免费在线订阅转换器”安全吗？",
+    "answer": "不安全。机场订阅 URL 本质上是明文账户令牌，提交给来路不明的公网转换器存在令牌泄露、流量被盗刷甚至节点与 DNS 被悄悄篡改的风险。正确做法顺序是：先找机场后台原生对应格式入口，其次选择与格式匹配的原生客户端，最后仅在确实有必要时使用自己离线可控的开源转换方案，绝不把主力订阅地址交给无审计网页。"
+  },
+  {
+    "question": "为什么 v2rayN 开了系统代理后，浏览器能用但终端 git/curl 或游戏没走代理？",
+    "answer": "因为“系统代理”只是向操作系统登记本地 HTTP/SOCKS 端口（如 10808/10809），只有主动读取该设置的程序（主要是浏览器和部分桌面软件）才会走代理，命令行工具、多数游戏与部分桌面 AI 客户端会直接跳过。若需接管全机 TCP 与 UDP 流量，需以管理员/提权身份开启 TUN 虚拟网卡模式，同时确认没有其他 VPN 软件争夺路由表。"
+  },
+  {
+    "question": "为什么 v2rayN 里所有节点突然同时超时、报错或 VMess 连接失败？",
+    "answer": "除了订阅过期与本地网络断开外，最常被忽视的原因是本机系统时间偏差过大。VMess 协议对客户端与服务器时钟精度高度敏感，Trojan/TLS 也会因时钟偏差导致证书校验失败。建议先检查操作系统日期、时间与时区，开启自动校时并立即同步 NTP 时间，同时排查是否被杀软隔离了核心文件或存在本地端口冲突。"
+  },
+  {
+    "question": "Windows Defender 提示拦截或隔离了 v2rayN 里的 xray.exe 或 sing-box.exe 怎么办？",
+    "answer": "开源代理核心由于无商业 EV 签名且具有网络转发特征，偶尔会被杀毒软件启发式误报。处理前提是先确认安装包下载自官方仓库 2dust/v2rayN 且本地 SHA-256 校验完全一致；确认无误后，再在安全中心保护历史记录中恢复文件并将独立纯英文工具目录加入排除项。若来源不明或哈希值不匹配，请立即删除全包并重置机场订阅密钥。"
+  },
+  {
+    "question": "为什么退出 v2rayN 后电脑浏览器彻底打不开网页？",
+    "answer": "这通常是程序被强制结束、崩溃或关机前未注销“系统代理”所致，导致系统网络设置中的手动代理仍指向 127.0.0.1 的本地端口，而背后已没有核心在监听。最快恢复方法是重新打开一次 v2rayN 并手动切回“清除系统代理”再正常退出，或直接进入系统“设置 → 网络和 Internet → 代理”关闭手动代理开关。"
+  },
+  {
+    "question": "v2rayN 和 Clash Verge Rev、FlClash、Hiddify、Karing 该怎么选？",
+    "answer": "按订阅格式与跨端需求选择即可，无需迷信性能排名：偏重多核心切换、Xray/VLESS 节点调试与 Base64 URI 订阅的桌面用户适合 v2rayN；明确持有 Clash YAML 策略组订阅的用户适合 Clash Verge Rev（桌面）或 FlClash（含 Android）；希望五平台（含 iOS）一套界面通吃多协议与 sing-box 的用户可重点评估 Hiddify 或 Karing。"
+  },
+  {
+    "question": "光速云、小明 Cloud 和快狸能直接导入 v2rayN 吗？为什么资料里写 Clash 只有 3 家？",
+    "answer": "必须区分品牌综合级与 v2rayN 专属矩阵级：在 34 家资料中，客户端字段明确提及 Clash 的 3 家是光速云（C）、小明 Cloud（C）、快狸（D），但这仅代表当前资料字段覆盖情况，不代表市场上仅这 3 家支持 Clash。三者在 v2rayN 专属矩阵行均仍保持 G 级待核实（因原始资料未点名 v2rayN）；快狸更限定 Clash/Shadowrocket 仅限一次性订阅，普通月付不可判支持；光速云 2026-08-19 快照另见 Shadowsocks 与 VLESS/AnyTLS，若导入 v2rayN 需核对接口格式并升级支持 AnyTLS 的较新内核。"
+  },
+  {
+    "question": "隐形人、灵猫网络、SOGO云、闪跃、全球云、无忧链接、Firefly 能用 v2rayN 吗？",
+    "answer": "前 5 家（隐形人、灵猫网络、SOGO云、闪跃、全球云）在兼容矩阵中均为 F 级，原始资料明确采用专属客户端登录且不提供第三方订阅链接，因此明确不能导入 v2rayN（即使部分品牌资料写了 VLESS、Shadowsocks 或 Trojan 协议名，也不代表开放订阅接口）。后 2 家（无忧链接、Firefly）为 E 级，正文与汇总描述存在冲突，核实前不能自动判定支持 v2rayN。"
+  }
+]

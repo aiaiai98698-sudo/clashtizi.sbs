@@ -1,0 +1,79 @@
+[
+  {
+    "id": "CONF-01",
+    "entity": "brand_index",
+    "topic": "商业展示标题人数",
+    "detail": "原标题写“第一主推＋12家重点推荐”，实际顶部名单共15家，按实际15家指定顺序保留。",
+    "status": "resolved_by_source"
+  },
+  {
+    "id": "CONF-02",
+    "entity": "guangsuyun",
+    "topic": "套餐数量差异",
+    "detail": "主推专项资料(SRC-01)列出4档套餐(99元/年、25元/月、147元一次性、680元/月)；综合清单(SRC-02)另列34、68、138元月付档，均已保留并标注在售待核实。",
+    "status": "documented"
+  },
+  {
+    "id": "CONF-03",
+    "entity": "kuaili",
+    "topic": "重复HTTPS错误链接与Clash限制",
+    "detail": "原始文本含重复https://https://错误链接；已保留原文供追溯，同时将Clash/Shadowrocket限定为一次性订阅，普通月付不可判定支持。",
+    "status": "guarded"
+  },
+  {
+    "id": "CONF-04",
+    "entity": "wuyoulianjie",
+    "topic": "第三方订阅描述冲突",
+    "detail": "旧汇总与正文“专属客户端”表述存在冲突，兼容性判定等级标为E(冲突)。",
+    "status": "needs_verification"
+  },
+  {
+    "id": "CONF-05",
+    "entity": "firefly",
+    "topic": "客户端与计费周期冲突",
+    "detail": "“专属客户端”与其他宣传冲突（等级E）；且“按月购买”括号与96元年付表冲突。",
+    "status": "needs_verification"
+  },
+  {
+    "id": "CONF-06",
+    "entity": "weifeng",
+    "topic": "新旧价格摘要差异",
+    "detail": "详细价格表137元/年100GB/月、27元/月200GB优先，旧摘要保留为历史记录。",
+    "status": "documented"
+  },
+  {
+    "id": "CONF-07",
+    "entity": "yinxingren",
+    "topic": "月付流量与优惠码候选",
+    "detail": "详细月付24元144GB优先于旧100GB；保留两个候选优惠码。",
+    "status": "documented"
+  },
+  {
+    "id": "CONF-08",
+    "entity": "roxi",
+    "topic": "注册地址与缺失标注冲突",
+    "detail": "文档开头提供地址与2026运营记载，末尾缺失清单仍标未获取；邀请码leon来自用户反馈。",
+    "status": "needs_verification"
+  },
+  {
+    "id": "CONF-09",
+    "entity": "kexinyun_speedtest",
+    "topic": "测速图完整日期缺失",
+    "detail": "可信云-节点测速实测.png 底部未清晰显示完整公历日期，按批次暂记2026-08-11，标注review-required。",
+    "status": "review_required"
+  },
+  {
+    "id": "CONF-10",
+    "entity": "gsy_media_pack",
+    "topic": "光速云解锁截图域名打码与日期",
+    "detail": "5张2026-08-19截图顶部订阅域名经打码处理且无完整日期头；保留为历史证据并标注review-required，不宣称为全部套餐实测通过。",
+    "status": "review_required"
+  },
+  {
+    "id": "CONF-11",
+    "entity": "indexing_policy",
+    "topic": "默认索引策略对齐",
+    "detail": "永久站点上线规则要求默认 indexable=true（通过 INDEXABLE=false 环境变量切换暂存屏蔽），已同时支持 Apache .htaccess 与 Cloudflare Pages _headers。",
+    "status": "configured"
+  }
+]

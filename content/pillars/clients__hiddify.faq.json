@@ -1,0 +1,34 @@
+[
+  {
+    "question": "Hiddify（Hiddify App）支持哪些操作系统？",
+    "answer": "根据项目客户端知识库（SRC-05），Hiddify 覆盖五大主流平台：Windows、Android、iOS/iPadOS、macOS 与 Linux，非常适合希望多端统一界面的用户。"
+  },
+  {
+    "question": "Hiddify 和 Clash Verge Rev 最大的区别是什么？",
+    "answer": "Clash Verge Rev 仅面向 Windows/macOS/Linux 三大桌面平台，围绕 Mihomo 内核与 YAML/Merge 覆写；Hiddify 则额外覆盖 Android 与 iOS/iPadOS，主打五平台统一轻量体验。"
+  },
+  {
+    "question": "Hiddify 在 iPhone 上免费吗？所有地区 App Store 都能搜到吗？",
+    "answer": "开源项目本身不强制收取软件买断费，但不同地区 App Store 的上架状态、合规条件与费用政策存在差异，请以官方 GitHub 仓库指向的合法商店实时页面为准。"
+  },
+  {
+    "question": "装好 Hiddify 就能直接上网了吗？",
+    "answer": "不能。Hiddify 只是本地代理客户端软件，本身不包含任何节点服务器或流量，必须导入合法有效的机场订阅或自建节点配置后才能连接。"
+  },
+  {
+    "question": "为什么兼容性检查器里“光速云 × Hiddify”显示 G 级而不是 C 级？",
+    "answer": "因为光速云原始客户端字段明确点名的是“自研客户端、Clash、Shadowrocket”，没有逐一点名 Hiddify。出于严谨原则，未点名组合保持 G 级待核实。"
+  },
+  {
+    "question": "Hiddify 导入订阅后提示超时或 0 节点，先查什么？",
+    "answer": "先确认品牌是否允许第三方订阅、复制的链接无空格或双 https:// 错误、本机系统时间准确，并切换一次蜂窝热点测试是否受本地网络/DNS 干扰。"
+  },
+  {
+    "question": "Hiddify 支持所有 34 家机场吗？",
+    "answer": "不支持。F 级 5 家专属客户端品牌（隐形人、灵猫网络、SOGO云、闪跃、全球云）不提供第三方订阅链接，无法导入 Hiddify。"
+  },
+  {
+    "question": "在哪里下载官方正版 Hiddify 最安全？",
+    "answer": "仅通过官方 GitHub 仓库（https://github.com/hiddify/hiddify-app）或其明确指向的合法官方应用商店下载，切勿从第三方修改包站获取。"
+  }
+]

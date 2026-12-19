@@ -1,0 +1,101 @@
+[
+  {
+    "sourceId": "SRC-01",
+    "role": "guangsuyun_primary",
+    "filename": "主推光速云品牌信息.txt",
+    "sizeBytes": 4837,
+    "lineCount": 76,
+    "charCount": 2038,
+    "sha256": "E6849320840740AFDF28DC40FD69EB778E311077EB7FC094D1B5D764CDFD1F5B",
+    "readStatus": "completed",
+    "ingestedAt": "2026-12-19"
+  },
+  {
+    "sourceId": "SRC-02",
+    "role": "brands_v22",
+    "filename": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sizeBytes": 397110,
+    "lineCount": 5120,
+    "charCount": 189771,
+    "sha256": "E53C4B783B9E559A521DE06E0F75E2E227529B2BF97F145AB5730829F6783EB1",
+    "readStatus": "completed",
+    "ingestedAt": "2026-12-19"
+  },
+  {
+    "sourceId": "SRC-03",
+    "role": "chart_styles",
+    "filename": "机场品牌图表样式.txt",
+    "sizeBytes": 32798,
+    "lineCount": 281,
+    "charCount": 13233,
+    "sha256": "2E3AAA677574CD50EFF4722FF6AEF416A9BC1CF9078297E6F13CDCEE0AA64D01",
+    "readStatus": "completed",
+    "ingestedAt": "2026-12-19"
+  },
+  {
+    "sourceId": "SRC-04",
+    "role": "content_matrix_v3",
+    "filename": "通用全站内容矩阵生产系统 V3.0.txt",
+    "sizeBytes": 55200,
+    "lineCount": 452,
+    "charCount": 21934,
+    "sha256": "E809D7FCFFD3B3D45FA7F55FF6A901C96F24C973DD5B5BB0596CA680416BD578",
+    "readStatus": "completed",
+    "ingestedAt": "2026-12-19"
+  },
+  {
+    "sourceId": "SRC-05",
+    "role": "clients_v2",
+    "filename": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+    "sizeBytes": 128894,
+    "lineCount": 999,
+    "charCount": 63366,
+    "sha256": "F7A34E3F9C9E6969A90C77B7F63AFC2222191E6A9C763349AC7A4B22611FBA8E",
+    "readStatus": "completed",
+    "ingestedAt": "2026-12-19"
+  },
+  {
+    "sourceId": "SRC-06",
+    "role": "free_resources_v1",
+    "filename": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+    "sizeBytes": 168556,
+    "lineCount": 1352,
+    "charCount": 77398,
+    "sha256": "626300D1AE68A580E19C5B95741BF243232656F733FC1F6ACE7628B3AD2976B2",
+    "readStatus": "completed",
+    "ingestedAt": "2026-12-19"
+  },
+  {
+    "sourceId": "SRC-07",
+    "role": "ai_tools_v1",
+    "filename": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+    "sizeBytes": 155625,
+    "lineCount": 1945,
+    "charCount": 68601,
+    "sha256": "CC6FCDF7F9377382EC1A197CEBC752D0821793A919BEA7B6AADA546256ED3481",
+    "readStatus": "completed",
+    "ingestedAt": "2026-12-19"
+  },
+  {
+    "sourceId": "SRC-08",
+    "role": "ai_short_drama_v1",
+    "filename": "通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0.txt",
+    "sizeBytes": 163678,
+    "lineCount": 1238,
+    "charCount": 71952,
+    "sha256": "5C08A83209B9B990FD60CBD07B9F8CE1B4E4118314B2EA67EDA77980B7771B63",
+    "readStatus": "completed",
+    "ingestedAt": "2026-12-19"
+  },
+  {
+    "sourceId": "SRC-09",
+    "role": "fusion_v2",
+    "filename": "八份知识资料融合补充指令 V2.0.txt",
+    "sizeBytes": 9927,
+    "lineCount": 97,
+    "charCount": 3787,
+    "sha256": "5CC94BFABEA0436A0B545A285B7CF7B8713A89DE018499D75ECF92C256349C21",
+    "readStatus": "completed",
+    "ingestedAt": "2026-12-19"
+  }
+]

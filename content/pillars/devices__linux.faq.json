@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Linux 桌面版应该选 Clash Verge Rev、FlClash、v2rayN 还是 Hiddify？",
+    "answer": "按你现有的配置格式与跨端需求决定：已有 Clash/Mihomo YAML 订阅并偏好经典桌面界面，可优先考察 Clash Verge Rev、FlClash 或 Clash Mi；需要同时管理 Xray 与 sing-box 多核心节点，适合看 v2rayN（Linux 版）；如果同时使用 Windows、macOS、Android、iOS 和 Linux 想尽量统一配置习惯，可考察 Hiddify、Karing、FlClash 或 Clash Mi。以上均为开源/免费核对项目，具体包与版本以官方仓库为准。"
+  },
+  {
+    "question": "没有图形界面（SSH-only）的 Linux 服务器能装 Clash Verge Rev 吗？",
+    "answer": "不合适。Clash Verge Rev、FlClash、Clash Nyanpasu 等属于桌面图形客户端，依赖 GUI 图形库与桌面环境。无头服务器、NAS 或纯终端开发机应优先选择 Web 管理客户端（如 v2rayA，结合 SSH 端口转发访问）或使用独立的命令行核心二进制程序（如 Mihomo / sing-box）搭配 systemd 服务运行。"
+  },
+  {
+    "question": "下载 Linux 客户端前怎么区分 amd64、x86_64 和 arm64 安装包？",
+    "answer": "在终端执行 uname -m 即可确认：显示 x86_64 时对应下载 x86_64 或 amd64 包（两者同一架构不同命名）；显示 aarch64 时对应下载 arm64 或 aarch64 包（常见于树莓派 64 位系统、ARM 云服务器）；两者不可混装，否则会报 Exec format error。发行版包格式同样要对应：Debian/Ubuntu 选 .deb，Fedora/RHEL 选 .rpm，跨发行版试跑可选 AppImage。"
+  },
+  {
+    "question": "为什么我在 Linux 客户端开启了代理，但终端里 git clone、curl 或 docker pull 还是连不上？",
+    "answer": "因为桌面系统代理（GNOME/KDE 设置）只被浏览器和部分图形应用读取，终端命令行工具和后台守护进程默认不读取它。对于 curl/git 等 CLI 工具，需在终端按需设置 http_proxy、https_proxy、all_proxy（建议 socks5h://）以及内网排除 no_proxy；对于 dockerd 拉取镜像，则需按 Docker 官方文档通过 systemd drop-in 单独配置，或审慎使用已排除容器网段的 TUN 模式。"
+  },
+  {
+    "question": "Linux 上配置代理，可以直接复制网上的 curl | sudo sh 一键脚本吗？",
+    "answer": "强烈不建议。不明来源的一键脚本通常以完整 root 权限执行，存在供应链投毒、篡改系统认证/sudoers、植入后门以及无法彻底卸载回滚的风险。正确做法是从官方 GitHub Release 或可信发行版源下载，核对校验和，并通过最小权限原则（专用非登录用户 + AmbientCapabilities=CAP_NET_ADMIN）或正规包管理器部署。"
+  },
+  {
+    "question": "为什么在跑着 Docker 的 Linux 机器上开启 TUN 或透明代理容易导致容器断网？",
+    "answer": "因为 Docker 会维护自己的 docker0 / br-* 网桥及 iptables/nftables 转发与 NAT 规则。若代理开启了全局 TUN 或透明代理却未排除容器网段（如 172.16.0.0/12）及本机回环，容器间互访与容器 DNS 查询会被劫持进代理隧道，同时如果防火墙默认策略拒绝 FORWARD 或发生 nftables/iptables-legacy 混用，就会出现大面积超时。建议开发机优先使用按需系统代理/环境变量而非全局透明代理。"
+  },
+  {
+    "question": "无头服务器上管理 v2rayA 或 Mihomo 的 external-controller 安全吗？",
+    "answer": "只有在严格加固后才安全。绝对不要把 Mihomo 的 external-controller 裸绑到 0.0.0.0:9090 或不设强随机 secret，也不要将 v2rayA 管理端口（默认 2017）无认证暴露到公网，否则攻击者可能窃取订阅链接、篡改分流规则或盗用流量。推荐做法是让控制端严格绑定 127.0.0.1，由管理员通过 ssh -N -L 本地端口转发到自己电脑的浏览器安全访问。"
+  },
+  {
+    "question": "SOGO云、隐形人等品牌写着支持多系统，能在我的 Linux 服务器上直接用订阅吗？",
+    "answer": "按本站 data/brands/brands.json 档案，隐形人、灵猫网络、SOGO云、闪跃、全球云均属于 F 级（专属客户端，不提供第三方订阅链接）。尤其 SOGO云虽然资料列四大系统及主流软路由，但正文已注明不提供订阅。此外快狸为 D 级，Clash/Shadowrocket 仅限一次性订阅且当前无对应一次性价格表；无忧链接与 Firefly 为 E 级描述冲突待核。Linux 用户下单前务必先确认能否导出通用订阅链接，以及是否存在匹配架构的原生包。"
+  },
+  {
+    "question": "本站档案里有哪些机场明确在客户端字段写了支持 Clash？",
+    "answer": "在当前 34 家品牌档案中，客户端字段明确提及 Clash 的有 3 家：光速云（C 级，含推广链接，通过链接注册可能为本站带来佣金）、快狸（D 级，仅限一次性订阅且当前无一次性价格表）、小明 Cloud（C 级，需注意区分月付档与 365 天总量档）。必须强调：该数字仅代表当前资料字段覆盖情况，不代表市场上仅这 3 家支持 Clash；同时所有在售状态均为 unverified_live，实际以面板说明为准。"
+  },
+  {
+    "question": "为什么 FlClash 和 Clash Party（Mihomo Party）在旧教程里的 GitHub 地址和现在不一样？",
+    "answer": "因为上游开源项目出现过仓库迁移或更名。根据本站 SRC-05（2026-12-09）核对记录：FlClash 原仓库 chen08209/FlClash 访问会跳转至 concord-net/FlClash；原 Mihomo Party 项目已采用 Clash Party 名称（仓库 mihomo-party-org/clash-party），旧名仅保留作别名识别。下载前请认准最新官方仓库入口，谨防同名山寨镜像。"
+  },
+  {
+    "question": "在 Linux 上导入 VMess 或 Trojan 节点全部超时，除了网络被封还有什么常见原因？",
+    "answer": "重点检查系统时钟与协议版本。根据本站 protocols.json 档案，VMess 对系统时间精度非常敏感，Trojan 依赖有效 TLS 证书与准确时间，若虚拟机休眠恢复或无头主机未开启 NTP 时间同步（可通过 timedatectl status 检查），会导致全量鉴权或 TLS 握手失败。此外若订阅混入 AnyTLS（如 2026-08-19 需复核快照记录）或 SS-2022，较旧核心也可能无法识别节点。"
+  },
+  {
+    "question": "在 Linux 修改路由表、防火墙或透明代理出错导致断网，应该按什么顺序回滚？",
+    "answer": "建议遵循六步干净回滚：先停止代理守护服务或退出 GUI 进程；撤除当前 Shell 代理环境变量（proxy_off）；将 GNOME/KDE 系统代理切回直连模式；用 ip -br addr 和 ip rule 检查并清除残余 TUN 接口与策略路由表，必要时对照变更前快照复原 nftables/iptables；确认 resolvectl 指向正常上游 DNS 而非已退出的本地监听端口；最后测试直连访问确认恢复。"
+  }
+]

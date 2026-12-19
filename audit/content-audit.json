@@ -1,0 +1,7 @@
+{
+  "method": "5-gram Jaccard (internal article body, excluding nav/footer)",
+  "threshold": 0.65,
+  "crossSiteCheck": "NOT_RUN (暂无授权跨站正文样本)",
+  "pagesChecked": 133,
+  "highSimilarityPairs": []
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "勾选“接受独立付费商店软件”和未勾选有什么区别？",
+    "answer": "iOS/iPadOS 与 macOS 上的 Shadowrocket、Stash、Quantumult X、Surge 5、Surge Mac 属于独立收费软件，与机场订阅分开计费。未勾选时向导会过滤掉它们，帮助你避免遗漏额外软件预算。"
+  },
+  {
+    "question": "为什么选了“iPhone / iPad”但不勾选付费软件时，候选变少了很多？",
+    "answer": "因为苹果生态中成熟度高的老牌代理工具多为商店收费应用；若希望寻找免费或跨平台候选，可关注 Hiddify、Karing、Clash Mi 或 sing-box for iOS 并以所在地区 App Store 实时页面为准。"
+  },
+  {
+    "question": "Clash Verge Rev、FlClash 和 Clash Mi 应该怎么选？",
+    "answer": "仅在 Windows/macOS/Linux 桌面使用、偏爱成熟 Tauri 界面与 Merge/Script 覆写可优先看 Clash Verge Rev；需要兼顾 Android 统一体验可看 FlClash；需要同时覆盖桌面和 iOS 的轻量统一体验可看 Clash Mi。"
+  },
+  {
+    "question": "v2rayN 和 v2rayNG 是同一款软件的电脑版和手机版吗？",
+    "answer": "不是同一代码库，但均关联 2dust 开源生态：v2rayN 面向 Windows/macOS/Linux 桌面多核心管理；v2rayNG 专用于 Android。切忌在网上下载任何自称“v2rayN 安卓版”的山寨安装包。"
+  },
+  {
+    "question": "为什么向导不提供“一键下载安装包”按钮？",
+    "answer": "为了确保供应链安全与版本准确，本站绝不自建或镜像第三方安装包，而是统一引导至官方 GitHub 项目页或合法应用商店，提醒用户自行核对系统架构与 SHA-256 哈希。"
+  },
+  {
+    "question": "我已经用着老版 Clash for Windows 了，需要立刻换吗？",
+    "answer": "原版 Clash 内核生态已停更，对 VLESS REALITY、Hysteria 2 与 AnyTLS 等新协议兼容受限。建议先备份现有 YAML 配置，再平滑迁移至 Clash Verge Rev、FlClash 或 Clash Mi 等基于 Mihomo 的客户端。"
+  },
+  {
+    "question": "软路由 OpenWrt 的四款插件（OpenClash/PassWall2/Nikki/HomeProxy）怎么快速区分？",
+    "answer": "OpenClash 生态最广适合熟手但资源占用较高；PassWall2 侧重 Xray/sing-box 混合架构；Nikki 面向较新 OpenWrt (>=24.10, fw4) 的 Mihomo 方案；HomeProxy 多见于 ImmortalWrt 环境。安装前务必核对固件分支与闪存容量。"
+  },
+  {
+    "question": "为什么 NekoBox for Android 不再建议新手直接优先安装？",
+    "answer": "因为项目资料记录（SRC-05，2026-12-09）显示 NekoBox for Android 已于 2026-11-21 归档，且同名 Google Play 应用存在被第三方控制的风险警示。"
+  },
+  {
+    "question": "跨平台客户端是不是就意味着买了软件所有系统都能免费通用？",
+    "answer": "不一定。开源跨平台工具通常各端各自发布免费包；但部分涉及苹果商店上架的版本可能存在独立内购、区域限制或不同价格策略，必须以对应官方商店页面说明为准。"
+  },
+  {
+    "question": "选定客户端后，怎么确认我的机场一定支持导入？",
+    "answer": "请携带该客户端名称前往本站“订阅兼容性检查器”，核对目标机场品牌及具体套餐是否属于 C 级资料提及，而非 F 级专属客户端或 D 级受限套餐。"
+  }
+]

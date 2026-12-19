@@ -1,0 +1,262 @@
+{
+  "auditSpec": "高级预防性 SEO / GEO / AEO 全站审计 V2.0",
+  "project": "clash梯子 (clashtizi.sbs)",
+  "mode": "READ_ONLY",
+  "auditedAt": "2026-12-19",
+  "environment": "local-preview (http://127.0.0.1:51293) + static dist/",
+  "distHtmlCount": 135,
+  "topDistHtmlCount": 135,
+  "sitemapUrlCount": 134,
+  "jsonLdCount": 145,
+  "httpProbeCount": 49,
+  "httpProbeFailures": [],
+  "statusCounts": {
+    "PASS": 25,
+    "WARN": 4,
+    "NOT_RUN": 5
+  },
+  "overallCoveragePct": 84.8,
+  "overallMeasuredScore": 93.5,
+  "dimensions": [
+    {
+      "id": "D1",
+      "name": "抓取、索引与规范化",
+      "weight": 25,
+      "applicableChecks": 7,
+      "evaluableChecks": 6,
+      "coveragePct": 85.7,
+      "measuredScore": 91.7,
+      "checks": [
+        {
+          "checkId": "CRAWL-ROBOTS",
+          "status": "PASS",
+          "evidence": "robots.txt Allow:/ + Sitemap 声明完整（本地 HTTP 200）"
+        },
+        {
+          "checkId": "CRAWL-SITEMAP",
+          "status": "PASS",
+          "evidence": "XML 可解析、134 条绝对 HTTPS URL、0 重复、0 遗漏、0 混入 noindex/404"
+        },
+        {
+          "checkId": "CRAWL-LASTMOD",
+          "status": "WARN",
+          "evidence": "全部 134 条 URL 当前同日建库 (2026-12-19)"
+        },
+        {
+          "checkId": "CRAWL-CANONICAL",
+          "status": "PASS",
+          "evidence": "134/134 可索引页自引用唯一 HTTPS canonical"
+        },
+        {
+          "checkId": "CRAWL-404",
+          "status": "PASS",
+          "evidence": "不存在路径返回真实 HTTP 404（非软 404），.htaccess 含严格 404 回退"
+        },
+        {
+          "checkId": "CRAWL-HEADERS",
+          "status": "PASS",
+          "evidence": "_headers/.htaccess 均无 X-Robots-Tag: noindex"
+        },
+        {
+          "checkId": "CRAWL-PROD-LIVE",
+          "status": "NOT_RUN",
+          "evidence": "尚未部署正式域名 https://clashtizi.sbs，未测线上 HTTPS/CDN/GSC 真实抓取"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "name": "内容原创性与商业合规",
+      "weight": 20,
+      "applicableChecks": 6,
+      "evaluableChecks": 5,
+      "coveragePct": 83.3,
+      "measuredScore": 100.0,
+      "checks": [
+        {
+          "checkId": "CONT-UNIQUE",
+          "status": "PASS",
+          "evidence": "133 页站内 5-gram Jaccard 审计 0 对 > 0.65 高相似"
+        },
+        {
+          "checkId": "CONT-CROSS-SITE",
+          "status": "NOT_RUN",
+          "evidence": "MISS-05：暂无授权外部旧站正文样本"
+        },
+        {
+          "checkId": "CONT-AFF-URL",
+          "status": "PASS",
+          "evidence": "全站 27 处光速云推广链接原文逐字符一致且含 rel='nofollow sponsored noopener'"
+        },
+        {
+          "checkId": "CONT-EXT-REL",
+          "status": "PASS",
+          "evidence": "缺失 rel noopener/noreferrer 外链数：0"
+        },
+        {
+          "checkId": "CONT-SECRETS",
+          "status": "PASS",
+          "evidence": "敏感凭据命中 0，本机绝对路径泄露 0"
+        },
+        {
+          "checkId": "CONT-MD-HYGIENE",
+          "status": "PASS",
+          "evidence": "未解析 **：0；裸 URL 邻中文：0"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "name": "GEO / AEO 与内容完整性",
+      "weight": 20,
+      "applicableChecks": 4,
+      "evaluableChecks": 3,
+      "coveragePct": 75.0,
+      "measuredScore": 100.0,
+      "checks": [
+        {
+          "checkId": "GEO-STATIC-BODY",
+          "status": "PASS",
+          "evidence": "全部 134 页静态 HTML 正文完整可读（0 空壳页）"
+        },
+        {
+          "checkId": "GEO-INTERNAL-GRAPH",
+          "status": "PASS",
+          "evidence": "死链 0，孤立页 0"
+        },
+        {
+          "checkId": "GEO-PILLAR-DEPTH",
+          "status": "PASS",
+          "evidence": "52 页完成深度扩写，Pagefind 索引 54,890 词"
+        },
+        {
+          "checkId": "GEO-AI-SEARCH-OBS",
+          "status": "NOT_RUN",
+          "evidence": "外部 AI 搜索平台（ChatGPT/Perplexity/AI Overviews）实际引用不可本地验证"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "name": "事实证据与可信度",
+      "weight": 15,
+      "applicableChecks": 6,
+      "evaluableChecks": 6,
+      "coveragePct": 100.0,
+      "measuredScore": 75.0,
+      "checks": [
+        {
+          "checkId": "EEAT-NO-FAKE-TEST",
+          "status": "PASS",
+          "evidence": "374 条兼容关系中无 testedAt 的 A 级实测 = 0（fakeTestedCount=0）"
+        },
+        {
+          "checkId": "EEAT-DATA-TIERS",
+          "status": "PASS",
+          "evidence": "measured / vendor / commercial / editorial / mock 五类数据严格隔离"
+        },
+        {
+          "checkId": "EEAT-CONFLICTS",
+          "status": "WARN",
+          "evidence": "11 项冲突已编号登记（其中 5 项待人工/客服核实：CONF-04/05/08/09/10）"
+        },
+        {
+          "checkId": "EEAT-MISSING",
+          "status": "WARN",
+          "evidence": "6 项缺失证据公开登记（含 0 条 A 级实测、MISS-03 快狸一次性表）"
+        },
+        {
+          "checkId": "EEAT-LEDGER",
+          "status": "WARN",
+          "evidence": "34/34 品牌审核台账待真实人工签核"
+        },
+        {
+          "checkId": "EEAT-DATE-FORMAT",
+          "status": "PASS",
+          "evidence": "ISO T00:00:00.000Z 日期泄露：0"
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "name": "Head / Schema / SERP 与分享",
+      "weight": 10,
+      "applicableChecks": 5,
+      "evaluableChecks": 5,
+      "coveragePct": 100.0,
+      "measuredScore": 100.0,
+      "checks": [
+        {
+          "checkId": "HEAD-META",
+          "status": "PASS",
+          "evidence": "135/135 唯一 Title/Desc、单一 H1、0 重复 H2、lang=zh-CN、viewport 完整"
+        },
+        {
+          "checkId": "HEAD-OG",
+          "status": "PASS",
+          "evidence": "og-cover.webp 存在（35124 bytes），135/135 页输出 OG 元信息"
+        },
+        {
+          "checkId": "SCHEMA-VALID",
+          "status": "PASS",
+          "evidence": "145 段 JSON-LD 全部合法可解析，0 语法错误"
+        },
+        {
+          "checkId": "SCHEMA-NO-FAKE",
+          "status": "PASS",
+          "evidence": "0 伪造 AggregateRating / Review"
+        },
+        {
+          "checkId": "SCHEMA-FAQ-SYNC",
+          "status": "PASS",
+          "evidence": "FAQPage 与可见 DOM 不匹配项：0"
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "name": "移动体验、性能、搜索与部署",
+      "weight": 10,
+      "applicableChecks": 6,
+      "evaluableChecks": 4,
+      "coveragePct": 66.7,
+      "measuredScore": 100.0,
+      "checks": [
+        {
+          "checkId": "UX-IMAGES",
+          "status": "PASS",
+          "evidence": "缺失尺寸：0；缺失 alt：0"
+        },
+        {
+          "checkId": "UX-PAGEFIND",
+          "status": "PASS",
+          "evidence": "Pagefind 索引文件 189 个，含 pagefind.js"
+        },
+        {
+          "checkId": "UX-DEPLOY-READY",
+          "status": "PASS",
+          "evidence": "dist/.htaccess 与 _headers 双部署就绪"
+        },
+        {
+          "checkId": "UX-VIEWPORTS",
+          "status": "PASS",
+          "evidence": "已执行 1440×900 与 390×844 浏览器复核（0 溢出 / 0 报错）"
+        },
+        {
+          "checkId": "UX-LIGHTHOUSE",
+          "status": "NOT_RUN",
+          "evidence": "尚未运行多轮真实设备 Lighthouse / 现场 CrUX INP 采集"
+        },
+        {
+          "checkId": "UX-PROD-HOST",
+          "status": "NOT_RUN",
+          "evidence": "尚未部署至生产 Cloudflare Pages 或 Apache 2.4 环境验证"
+        }
+      ]
+    }
+  ],
+  "findingsCountBySeverity": {
+    "P2": 3,
+    "P3": 1
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "question": "OpenClash 和 PassWall2、Nikki、HomeProxy 应该怎么选？",
+    "answer": "四者都是 OpenWrt 生态的透明代理应用，但底层内核、配置格式和固件前置条件不同，并非速度排名。OpenClash 调用 Mihomo（Clash Meta）内核，适合熟悉 Clash YAML 配置与覆写的用户；PassWall2 调用 Xray/sing-box，擅长 LuCI 节点列表与访问控制；Nikki 同样基于 Mihomo，但官方 README 要求 OpenWrt 不低于 24.10、Linux 内核不低于 5.13 且为 firewall4；HomeProxy 定位 ImmortalWrt 且明确 ARM64/AMD64（sing-box 内核），不能泛化到全部 OpenWrt。同一台路由器切勿同时启用多套透明代理插件。"
+  },
+  {
+    "question": "家里只有 16MB 闪存、128MB 内存的老式硬路由，能稳跑 OpenClash 吗？",
+    "answer": "不建议安装。OpenClash 插件本体、dnsmasq-full、防火墙依赖、Mihomo 内核与 GeoIP/GeoSite 地理库往往占用数十 MB 存储，运行时解析 YAML 与构建域名树又消耗大量 RAM。16MB Flash 小路由极易写爆 /overlay 或在启动后反复触发 Linux OOM Killer 崩溃重启。常规稳妥建议至少预留 128MB 以上可用存储及 512MB–1GB RAM（或使用 x86_64 软路由小主机）。"
+  },
+  {
+    "question": "firewall3（iptables）和 firewall4（nftables）对安装 OpenClash 有什么影响？",
+    "answer": "两者决定了完全不同的内核依赖包。OpenWrt 21.02 及更早固件多为 firewall3，需要 iptables-mod-tproxy、ipset、kmod-ipt-nat 等包；OpenWrt 22.03/23.05/24.10 与较新 ImmortalWrt 默认转向 firewall4，需要 nftables、kmod-nft-tproxy、kmod-nft-socket、kmod-nft-nat（TUN 模式还需 kmod-tun）以及完整版 dnsmasq-full。此外 OpenWrt 24.10 部分平台开始转向 apk 包管理器，照搬旧教程里的 opkg 命令可能直接报错。"
+  },
+  {
+    "question": "能用网上分享的一键 SSH 远程脚本自动安装 OpenClash 和内核吗？",
+    "answer": "强烈不建议。软路由处于全屋所有设备的流量总闸门位置，直接执行 curl 某陌生域名 | sh 的未审计 root 脚本存在植入后门、劫持 DNS 与偷换订阅等严重安全风险。稳妥做法是通过官方 GitHub Release（vernesong/OpenClash 与 MetaCubeX/mihomo）或信任的官方固件软件源获取安装包，并在覆盖前核对路由器 CPU 架构。"
+  },
+  {
+    "question": "OpenClash 里的 Fake-IP 和 Redir-Host、TProxy 和 TUN/Mixed 模式怎么选？",
+    "answer": "Fake-IP 向客户端快速返回虚拟保留地址（198.18.0.0/16），DNS 响应快、泄漏面小，适合绝大多数家庭起步，只需把 NTP、*.lan、*.local 及特殊内网/游戏域名加入 fake-ip-filter 豁免；Redir-Host 返回真实公网 IP，兼容性直观但对 DNS 分流要求高。接管方式上，Redir+TProxy 性能损耗较低但依赖 fw3/fw4 TProxy 内核模块；TUN 与 Mixed（TCP 走 Redir、UDP 走 TUN）需要 kmod-tun，在低性能硬路由上 CPU 开销略高。"
+  },
+  {
+    "question": "家用部署 OpenClash 选主路由还是旁路由（单臂网关）更好？",
+    "answer": "取决于你对“故障爆炸半径”的承受能力。主路由拓扑干净、无非对称路由，但一旦升级出错或 OOM 崩溃，全屋手机、电视与智能家居都会同时断网；旁路由让硬路由保持原生拨号稳定，仅把需要代理的设备指向旁路由网关，升级或重启不影响其他家人，但配置不当容易因双开 DHCP 或缺少合理伪装（Masquerade）引发非对称路由慢网问题。"
+  },
+  {
+    "question": "为什么每次自动更新机场订阅后，我手动改的直连规则就被覆盖清空了？",
+    "answer": "因为直接编辑了会被远程拉取覆盖的订阅配置文件。正确做法是将“机场节点数据”与“本地策略规则”解耦：要么使用 OpenClash 自带的覆写设置/自定义规则/自定义 Fake-IP 过滤模块，要么维护一份永不被覆盖的本地主控 YAML 模板，仅以 proxy-providers 方式引用机场节点池。"
+  },
+  {
+    "question": "OpenClash 显示“运行中”，但全屋设备都打不开网页，最常见原因是什么？",
+    "answer": "高频原因有四类：第一，dnsmasq 53 端口与 AdGuard Home/SmartDNS/MosDNS 抢占或互指形成 DNS 死循环；第二，缺少 kmod-nft-tproxy、kmod-tun 或 dnsmasq-full 关键依赖模块；第三，default-nameserver 填了必须走代理才能连上的海外 DoH 造成启动死锁；第四，无 RTC 电池的路由器断电重启后系统时间错乱，导致 TLS 证书与 VMess/Trojan 鉴权全部失效。排查时先在 SSH 核对 date、ping 公网 IP、nslookup 及运行日志。"
+  },
+  {
+    "question": "为什么软路由开启 IPv6 后，很多海外网站仿佛没走 OpenClash 规则？",
+    "answer": "这是典型的 IPv6 旁路泄漏。如果主路由继续通过 RA/DHCPv6 下发运营商 IPv6 网关与 DNS，而 OpenClash 仅接管了 IPv4 转发，支持双栈的终端就会优先走 IPv6 直连绕过代理规则。另一类常见现象是节点仅支持 IPv4 出站却返回了 AAAA 记录导致白屏超时。建议要么统一关闭代理链路下的无谓 IPv6 旁路，要么完整配齐 fw4 IPv6 TProxy 与 DNS 策略，切忌一半开一半不管。"
+  },
+  {
+    "question": "为什么把代理搬上软路由后，家里月度流量突然几天就耗光？",
+    "answer": "常见元凶是 4K 智能电视、游戏主机/Steam 大型补丁更新（动辄 50GB–150GB）以及 NAS 的 Docker 镜像/云盘同步/PT 下载流量误走代理节点，同时 BT/P2P 高并发还可能触发机场风控。部署完成后务必配置局域网访问控制黑白名单，强烈建议将 NAS 和下载机直接绕过透明代理，并确认国内视频与游戏下载域名命中 DIRECT。"
+  },
+  {
+    "question": "SOGO云资料里写了支持“主流软路由”，是不是直接把订阅填进 OpenClash 就能用？",
+    "answer": "不能这样推断。按本站 brands.json 档案核查，SOGO云虽在客户端资料中列有“四大系统及主流软路由”，但正文明确注明“不提供订阅”，兼容等级评定为 F 级（隐形人、灵猫网络、闪跃、全球云同样为 F 级专属客户端无订阅）。只要服务商不提供标准第三方订阅链接，原生 OpenClash 插件就无法导入使用。"
+  },
+  {
+    "question": "资料库里哪些机场品牌明确提及支持 Clash（可用于评估 OpenClash）？",
+    "answer": "在当前 34 家品牌资料中，客户端字段明确提及 Clash 的有 3 家：光速云（C 级，资料列自研客户端及 Clash/Shadowrocket，含 2026-08-19 复核截图中的 Shadowsocks/VLESS/AnyTLS 记录，具体套餐订阅格式需核对）、快狸（D 级，Clash 仅限一次性订阅且当前无对应价格表，普通月付不可判支持）、小明 Cloud（C 级，资料列 Clash/Shadowrocket 第三方订阅，365 天 600GB/2000GB 为年总额）。须强调这仅代表当前资料字段覆盖情况，不代表市场上仅这 3 家支持 Clash；无忧链接与 Firefly 为 E 级冲突待核。"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "question": "本站设备适配中心说的“四层适配模型”具体指哪四层？",
+    "answer": "四层分别是：第 1 层设备硬件与操作系统（CPU架构、OS版本、VPN/TUN权限）、第 2 层客户端软件（官方渠道、授权模式、维护状态）、第 3 层代理内核（Mihomo、Xray、sing-box、v2fly）以及第 4 层机场套餐订阅权限（是否提供订阅链接、套餐限制、协议与设备上限）。只有四层全部匹配，连接才能稳定可用。"
+  },
+  {
+    "question": "资料库收录的 28 款客户端里，哪些真正覆盖了五大终端平台？",
+    "answer": "根据 data/clients/clients.json 当前平台标签，同时覆盖 Windows、macOS、Linux、Android 与 iOS/iPadOS 的客户端共 3 款：Hiddify（Xray/sing-box）、Karing（sing-box）和 Clash Mi（Mihomo）。FlClash 覆盖 Windows、macOS、Linux 与 Android 四端，不包含 iOS。各端安装包与功能差异仍需按官方版本核对。"
+  },
+  {
+    "question": "“客户端字段明确提及 Clash 的有 3 家”是不是说市场上只有这 3 家支持 Clash？",
+    "answer": "不是。这 3 家（光速云 C 级、快狸 D 级仅限一次性订阅、小明 Cloud C 级）仅代表本站当前 34 家品牌资料的字段覆盖情况，不代表市场上仅这 3 家支持 Clash。例如大佬云、速界、光年梯、可信云也提及了第三方订阅但未列具体软件名，购买前仍需向品牌确认。"
+  },
+  {
+    "question": "开源或免费的代理客户端是不是就自带免费节点或流量？",
+    "answer": "不是。所有资料库收录的客户端（无论免费开源还是 App Store 付费商店软件）都只是本地网络代理与规则管理软件，本身不附送任何跨境节点、流量或机场服务。节点和流量需要另行通过第 4 层的机场订阅服务获取，两类成本应分开核算。"
+  },
+  {
+    "question": "28 款客户端里有哪些需要特别注意付费授权或应用内购买？",
+    "answer": "在结构化字段 licenseType 中，Shadowrocket、Stash、Quantumult X 与 Surge Mac 共 4 款标为 paid_store_check。此外，Surge 5（iOS）与 Potatso 虽然基础字段标为 open_source_or_free_check，但其商店资料明确提示包含应用内购买或订阅/一次性购买选项。具体价格随区服和开发者策略变化，请以官方商店页为准。"
+  },
+  {
+    "question": "为什么部分机场写了“全平台支持”，却不能导入 Clash 或 OpenClash？",
+    "answer": "因为“全平台支持”经常是指品牌自己提供了 Windows、macOS、Android、iOS 的专属登录客户端，并不等价于开放标准订阅链接。资料库中的 F 级品牌（隐形人、灵猫网络、SOGO云、闪跃、全球云）均明确记录为专属客户端、不提供订阅链接，无法直接用于第三方通用客户端。"
+  },
+  {
+    "question": "快狸的 Clash 支持为什么被评为 D 级而不是 C 级？",
+    "answer": "因为快狸原资料明确写明：自研客户端为主，Clash 与 Shadowrocket 仅限一次性订阅，且本站当前提取的快狸价格表仅含月付 50GB–1TB 与年付 30GB 档，缺少对应一次性价格表。普通月付或年付用户不能据此判定支持 Clash，所以必须归为 D 级（指定条件/套餐）。"
+  },
+  {
+    "question": "NekoBox for Android 现在还能继续下载安装吗？",
+    "answer": "不建议将其作为新建设备的首选。根据 SRC-05 档案记录，NekoBox for Android 原项目已于 2026-11-21 归档，且原资料同时记录了其同名 Google Play 版本被第三方控制的警告。现存用户建议规划迁移至仍在维护的 v2rayNG、Clash Meta for Android、FlClash 或 sing-box for Android (SFA)。"
+  },
+  {
+    "question": "换了新手机或电脑后，迁移代理配置最安全的步骤是什么？",
+    "answer": "推荐四步法：先在旧机完整备份订阅地址、规则与覆写配置；确认新机系统架构和目标客户端配置格式（YAML vs sing-box JSON）；在新机并行安装验证连通性、DNS 与设备在线数，暂不卸载旧机；确认新机稳定后再删除旧机配置、卸载软件并在机场面板重置订阅 Token。"
+  },
+  {
+    "question": "机场品牌介绍里写了 VLESS，为什么旧版 Clash 导入后节点丢失或报错？",
+    "answer": "VLESS（尤其是搭配 REALITY 或 Vision）以及较新的 AnyTLS、Hysteria 2 协议高度依赖客户端底层内核版本。旧版 Clash 内核早已停止跟进这些新协议参数，必须升级到 Mihomo、较新 Xray 或 sing-box 等现代内核客户端，并核对订阅模板是否与目标内核兼容。"
+  },
+  {
+    "question": "OpenWrt 软路由安装代理插件前必须检查哪几项硬指标？",
+    "answer": "至少核对四项：一是固件分支（如 HomeProxy 面向 ImmortalWrt 而非全部 OpenWrt）；二是 OpenWrt 版本、Linux 内核与防火墙框架（如 Nikki 要求 OpenWrt ≥ 24.10、内核 ≥ 5.13 及 firewall4）；三是 CPU 架构（如 ARM64/AMD64）；四是 /overlay 可用闪存空间与内存，防止写满变砖。"
+  },
+  {
+    "question": "本站 2026-08-11 与 2026-08-19 的测速截图能用来给机场排快慢吗？",
+    "answer": "不能。data/evidence/speedtests.json 收录的 24 条记录全部标记为 review-required 单日快照，不同品牌测试时间与环境并不一致，也不包含长期稳定性与全天并发样本，更不能覆盖全部 AI/流媒体账号可用性。这些截图仅用于辅助核对当时出现的协议字段（如 Shadowsocks、VLESS、AnyTLS）与节点存在记录。"
+  }
+]

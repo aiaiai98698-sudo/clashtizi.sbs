@@ -1,0 +1,50 @@
+[
+  {
+    "question": "iPhone 上买了 Shadowrocket（小火箭），是不是所有机场都能直接导入使用？",
+    "answer": "不是。Shadowrocket 只是独立的客户端工具，能否导入取决于机场是否下发第三方订阅链接以及你的具体套餐是否支持。按本站 34 家品牌资料核查，隐形人、灵猫网络、SOGO云、闪跃、全球云属于 F 级（仅专属客户端、无订阅链接），买了小火箭也无法导入；快狸为 D 级，Clash/Shadowrocket 仅限一次性订阅且当前无对应一次性价格表；无忧链接与 Firefly 为 E 级冲突待核。资料明确提及 Clash/Shadowrocket 的 3 家为光速云、快狸、小明 Cloud（仅代表当前资料字段覆盖情况，不代表市场上仅这 3 家支持）。"
+  },
+  {
+    "question": "Shadowrocket、Stash、Quantumult X、Surge 5 现在在 App Store 多少钱？",
+    "answer": "本站不伪造或搬运易过期的 App Store 实时价格。这四款工具均为独立开发的网络配置软件（不包含节点或流量），且不同国家/地区 App Store 的上架状态、货币、税费与内购授权档位（如 Surge 5 的应用内购买、Stash/Shadowrocket/Quantumult X 的买断或变化）会随时调整。购买前请务必用本人账号在实时商店页面核对当前标价与授权条款。"
+  },
+  {
+    "question": "能不能用网上分享的或商家提供的共享 Apple ID 下载 iOS 客户端？",
+    "answer": "强烈不建议。使用来路不明的共享 Apple ID 存在明显安全与隐私风险：一旦误在系统「设置 → iCloud」中登录，他人可能远程锁定设备、抹除数据或访问个人同步信息；即使只在 App Store 登录，也可能因账号异常被风控封禁而无法更新应用。稳妥做法是自行注册并管理独立的 Apple ID，通过正规渠道获取软件。"
+  },
+  {
+    "question": "为什么 iPhone 锁屏几分钟或打开大型 App 后，代理图标会自动断开？",
+    "answer": "最常见原因是触发了 iOS 的 Jetsam 内存限制。iOS 上的代理运行在独立的 NEPacketTunnelProvider 扩展进程里，系统赋予它的硬内存上限远低于前台 App。如果同时加载了超大规模 GeoIP/GeoSite 规则集、开启全局 HTTPS 解密（MITM）、挂载大量脚本重写或高频并发测速，扩展进程容易因内存超限被系统直接强杀。精简规则集、关闭非必要抓包与重写通常能显著改善稳定性。"
+  },
+  {
+    "question": "同一台 iPhone 可以同时开启 Shadowrocket 和另一款代理软件吗？",
+    "answer": "在常规个人配置下不行。iOS 同一时间通常只允许一个基于 NEPacketTunnelProvider 的 VPN 隧道处于激活状态。开启第二个客户端时会接管或断开第一个；如果两者都开启了按需连接（On-Demand），还可能造成隧道互相抢占、图标闪烁甚至完全断网。排查断网时请先在系统「VPN 与设备管理」中确认没有冲突配置。"
+  },
+  {
+    "question": "Base64 节点列表、Clash YAML 和 sing-box JSON 在 iOS 上有什么区别？",
+    "answer": "三者的数据结构与解析器完全不同，不能混贴。Base64 解码后是单行节点 URI 列表，通常适合 Shadowrocket、Streisand、OneClick 等直接读取但缺乏完整策略组定义；Clash/Mihomo YAML 包含 proxies、proxy-groups 与 rules 层级，主要给 Stash、Clash Mi（及支持规则转换导入的 Karing）使用；sing-box JSON 语法严格，适用于 SFI（sing-box）、Hiddify、Karing。导入报错或节点为空时，优先核对订阅接口返回的格式与客户端内核是否匹配。"
+  },
+  {
+    "question": "为什么机场宣传支持 VLESS 或 AnyTLS，导入我的旧客户端后却看不到节点？",
+    "answer": "因为协议名相同不代表传输层和内核版本兼容。根据本站 protocols.json 档案，VLESS 常搭配 TLS/REALITY/Vision 使用，SS-2022 需要较新内核，AnyTLS（如本站 2026-08-19 需复核测试截图中出现的 VLESS / AnyTLS 记录）也要求较新的客户端与内核版本。如果旧版客户端无法解析新协议字段，往往会直接跳过对应节点，导致节点数量缺失。"
+  },
+  {
+    "question": "iPhone 上用 Hysteria 2 协议节点在 5G 网络下反而比普通节点慢甚至断流，是软件坏了吗？",
+    "answer": "通常不是软件故障。Hysteria 2 基于 QUIC（UDP）传输，虽然在高丢包链路上具有特定吞吐表现，但对运营商或公共 Wi-Fi 的 UDP QoS 限速及防火墙策略非常敏感。如果当前蜂窝网络或路由器限制了 UDP 流量，它的表现就可能不如基于 TCP 的常规节点。此时可对比切换同地区的 Trojan/VLESS/Shadowsocks 节点做交叉验证。"
+  },
+  {
+    "question": "iOS 端 Potatso 还是只能用旧协议的老软件吗？",
+    "answer": "不要直接套用多年前的旧教程。根据本站 SRC-05 客户端档案记录，本次核对的 App Store 商店资料已称 Potatso 兼容 Mihomo（Clash），并列有月订阅、年订阅或一次性购买选项；早期关于旧协议的描述仅保留作历史资料。安装或付费前，请直接核对其当前商店页面说明的协议与订阅条款。"
+  },
+  {
+    "question": "在已经部署了 OpenClash 等软路由的家里，iPhone 还需要一直开着代理 App 吗？",
+    "answer": "一般不需要同时叠加。家庭软路由已经接管局域网流量时，手机端继续保持全局/分流 VPN 往往会形成双重代理，增加耗电、延迟并可能引发 DNS 或分流规则冲突。合理的做法是在客户端的按需连接（On-Demand）规则中将家庭 Wi-Fi 的 SSID 设为断开直连（需注意 iOS 读取 SSID 通常要求相应定位权限），离家切换蜂窝网络时再自动启用。"
+  },
+  {
+    "question": "Apple TV（tvOS）可以直接用 iPhone 上买过的代理软件吗？",
+    "answer": "不一定，要按具体软件的商店授权与平台支持逐款核对。按本站 SRC-05 档案记录，Stash 注明「Apple TV 等以商店为准」，sing-box 官方 Apple 文档确认存在 SFI/SFM/SFT（tvOS）命名体系但分发渠道与商店名称需复核。并非所有 iOS 客户端都提供 tvOS 版本，且 iOS 单端付费授权不等于全 Apple 生态必然免费通用。"
+  },
+  {
+    "question": "如何区分光速云、小明 Cloud 和快狸在 iOS 第三方客户端上的真实条件？",
+    "answer": "按本站 data/brands/brands.json 档案：光速云（C 级）资料列自研客户端及 Clash、Shadowrocket，具体系统及套餐限制需核对（含推广链接，通过链接注册可能为本站带来佣金）；小明 Cloud（C 级）资料列 Clash、Shadowrocket 第三方订阅，同时需留意区分月付档与 365 天总量档；快狸（D 级）明确写明 Clash 与 Shadowrocket 仅限一次性订阅，且当前资料无对应一次性价格表。三者目前均为 unverified_live（在售状态未实时核验），下单前请以实际面板说明为准。"
+  }
+]

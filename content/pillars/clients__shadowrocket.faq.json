@@ -1,0 +1,50 @@
+[
+  {
+    "question": "买了 Shadowrocket（小火箭）后，是不是所有机场的节点都能直接导入使用？",
+    "answer": "不能。Shadowrocket 只是独立的 iOS/iPadOS 网络工具软件，本身不附送节点或流量，能否导入完全取决于机场套餐是否提供第三方订阅链接。依据本站 34 家品牌档案，隐形人、灵猫网络、SOGO云、闪跃、全球云属于 F 级（专属客户端、无订阅链接），小火箭无法导入；快狸为 D 级，Clash/Shadowrocket 仅限一次性订阅且当前无对应一次性价格表；无忧链接与 Firefly 为 E 级冲突待核。当前资料字段明确提及 Clash/Shadowrocket 的仅有 3 家（光速云、快狸、小明 Cloud），但这仅代表当前资料字段覆盖情况，不代表市场上仅这 3 家支持。"
+  },
+  {
+    "question": "Shadowrocket 现在在 App Store 到底多少钱？为什么不直接标出具体价格？",
+    "answer": "本站不伪造或搬运易过期的 App Store 实时价格。不同国家/地区的商店上架状态、货币税费及开发者定价策略会随时调整，且网络上流传的二手报价截图往往已经失效。查阅 Shadowrocket、Stash、Quantumult X 或 Surge 5 时，唯一可信依据是你本人 Apple ID 所在地区的实时 App Store 结算页面（官方美区页面 ID 为 id932747118）。"
+  },
+  {
+    "question": "可以用网上免费分享的共享 Apple ID 或商家赠送账号下载 Shadowrocket 吗？",
+    "answer": "绝对不建议。一旦误在系统「设置 → 顶栏 Apple 账户（iCloud）」而非「App Store → 媒体与购买项目」登录共享账号，对方可通过「查找」锁定或抹除设备，并可能触发通讯录、照片、备忘录等隐私同步外泄。即便只在商店登录，共享账号也极易因异地风控被停用，导致无法更新协议兼容版本。稳妥做法是自行注册并独立管理对应地区的 Apple ID，开启双重认证。"
+  },
+  {
+    "question": "Shadowrocket 和 Stash、Quantumult X、Surge 5、Clash Mi 有什么核心区别？",
+    "answer": "五者定位与配置格式不同，并非速度排名。Shadowrocket 擅长轻量导入 Base64/URI 节点列表与原生 .conf 规则；Stash 与 Clash Mi 面向 Clash/Mihomo YAML 策略组，适合桌面端也在用 Clash 系的用户；Quantumult X 侧重高阶分流规则、请求重写与脚本；Surge 5 定位移动端专业网络诊断与调试（资料列含应用内购买）。此外 SFI、Hiddify、Karing 为跨平台/sing-box 生态常见备选，选型前应先核对自己的机场订阅格式。"
+  },
+  {
+    "question": "为什么导入订阅后节点列表是空的，或者比机场网页上显示的少了很多？",
+    "answer": "常见原因有四类：第一，复制了格式不匹配的接口（如 sing-box JSON 或含复杂字段的 Clash 模板）；第二，订阅链接已过期、被防火墙拦截或套餐流量耗尽；第三，订阅里混入了旧版客户端不认识的新协议（如 AnyTLS 或含 REALITY/Vision 新参数的 VLESS，旧解析器会静默跳过节点）；第四，机场属于 F 级专属客户端模式不发第三方订阅。排查时先在浏览器核对订阅是否返回文本，再确认客户端是否为官方商店较新版。"
+  },
+  {
+    "question": "Shadowrocket 连接后测速全部超时，第一步最该查什么？",
+    "answer": "优先查三件事：一是手机「设置 → 通用 → 日期与时间」是否开启自动对时（VMess 与 Trojan 对系统时钟精度和 TLS 证书有效窗口非常敏感，时间偏差会表现为看似全节点超时）；二是关闭代理后原生浏览器能否正常联网（排查酒店/校园网 Captive Portal 认证页）；三是切到蜂窝热点复测，排除当前局域网防火墙阻断代理端口。排除本地环境后，再核查机场账户有效期与并发设备上限。"
+  },
+  {
+    "question": "为什么 iPhone 锁屏几分钟或打开大型游戏后，Shadowrocket 会自动断开？",
+    "answer": "最常见原因是触发了 iOS 的 Jetsam 内存强杀机制。所有 iOS 代理工具都运行在独立的 NEPacketTunnelProvider 扩展进程里，系统赋予它的后台内存上限远低于前台 App。同时挂载多份十万级域名/IP 规则集、长期开启全局 HTTPS 解密（MITM）、堆叠大量正则脚本或高并发测速都会推高内存峰值，被系统静默 SIGKILL。精简规则与模块、日常关闭 MITM 通常能显著改善稳定性。"
+  },
+  {
+    "question": "普通上网、看视频或使用 AI 工具，需要安装 Shadowrocket 的 CA 根证书开启 HTTPS 解密吗？",
+    "answer": "完全不需要。HTTPS 解密（MitM）会授予代理工具伪造任意站点 TLS 证书并查看明文请求的权限，属于全设备级信任降级。绝对不要下载和信任群文件、博客或陌生教程分享的现成根证书，也不要开启 hostname = * 全局解密，否则不仅会导致银行、支付等采用证书固定的 App 报错断网，还会暴露敏感凭证并拉高内存消耗。仅在开发者本人明确需要调试特定非敏感域名时，才可用本机随机生成的新证书短时开启。"
+  },
+  {
+    "question": "Shadowrocket 的全局路由里「配置」「代理」「直连」「场景」应该怎么选？",
+    "answer": "日常主力选「配置（Config）」，按规则实现国内直连与海外分流；「代理（Proxy）」适合短期排障验证节点本身是否可用，长期开启会迅速消耗流量且拖慢国内应用；「直连（Direct）」保持隧道开启但不转发到代理节点，仅用于临时对比原生网络；「场景（Scene）」配合按需连接可实现按 Wi-Fi SSID 自动切换，例如回到部署了 OpenClash 软路由的家里自动断开手机代理，避免双层套娃。"
+  },
+  {
+    "question": "为什么手机在 5G 蜂窝网络下 Hysteria 2 节点经常断流或不如 TCP 节点稳？",
+    "answer": "Hysteria 2 基于 QUIC（UDP）传输，依据本站 protocols.json 资料，它对运营商 UDP QoS 限速和路由器防火墙策略非常敏感。在部分时段或校园/企业 Wi-Fi、蜂窝基站上，UDP 数据包会被限速或直接丢弃，导致实际体验反而不如常规 TCP 类节点。遇到此类情况时，只需切换到同一订阅下的 VLESS/TLS、Trojan 等 TCP 节点进行对比，不必误判为整条机场瘫痪。"
+  },
+  {
+    "question": "同一个 iPhone 可以同时开启 Shadowrocket 和另一款代理软件（如 Stash 或自研 App）吗？",
+    "answer": "常规个人配置下不行。iOS 同一时间通常只允许一个基于 NEPacketTunnelProvider 的 VPN 隧道处于激活状态。若两款工具都开启了「按需连接（On-Demand）」，切换网络时会触发两个隧道互相抢占、状态栏图标闪烁甚至彻底断网。排查时请在系统「设置 → VPN」中检查并只保留一款工具启用按需连接。"
+  },
+  {
+    "question": "光速云、快狸、小明 Cloud 在 Shadowrocket 上的实际适配条件有何区别？",
+    "answer": "按本站资料库记录：光速云为 C 级，资料明确提及自研客户端及 Clash、Shadowrocket（含 99 元/年轻量版 69GB/月与 147 元一次性 247GB 总额等七档套餐，注意非实际 8.25 元月付；2026-08-19 复核截图含 Shadowsocks/VLESS/AnyTLS 记录），具体系统与套餐限制仍需核对；快狸为 D 级，Clash 与 Shadowrocket 仅限一次性订阅且当前无对应价格表，普通月付不可判支持；小明 Cloud 为 C 级，资料列 Clash/Shadowrocket 第三方订阅（注意 365 天 600GB/2000GB 为年总额而非月额度）。"
+  }
+]

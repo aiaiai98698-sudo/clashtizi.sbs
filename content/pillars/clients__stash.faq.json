@@ -1,0 +1,34 @@
+[
+  {
+    "question": "Stash 和桌面端的 Clash Verge Rev 配置完全通用吗？",
+    "answer": "两者都使用 Clash YAML 风格与相似的策略组/规则概念，迁移成本很低；但 iOS 与桌面的系统权限、TUN/扩展内存限制及部分字段细节仍存在差异，不建议不加检查直接复制整份桌面大配置。"
+  },
+  {
+    "question": "Stash 需要单独付费购买吗？多少钱？",
+    "answer": "Stash 是独立的 App Store 收费软件，与机场订阅分开计费。不同地区商店的价格、上架状态与内购政策存在差异，本站不编造固定价格，请以你自有合法地区 App Store 实时页面为准。"
+  },
+  {
+    "question": "可以用网上买的共享 Apple ID 下载 Stash 吗？",
+    "answer": "绝对不建议。共享 Apple ID 可能导致 iPhone 被远程锁定勒索、个人隐私同步泄露以及后续无法正常更新软件。"
+  },
+  {
+    "question": "为什么 Stash 在兼容性矩阵里和光速云的组合目前是 G 级？",
+    "answer": "因为光速云原始资料明确点名的是“自研客户端、Clash、Shadowrocket”，未逐一点名 Stash。出于严谨原则，未直接点名的软件在本库保留 G 级待核实。"
+  },
+  {
+    "question": "为什么在 Stash 导入某些机场订阅会提示格式错误？",
+    "answer": "常见原因是拿错了 Base64/V2Ray 订阅或 sing-box JSON 链接。Stash 主要读取 Clash YAML 格式，导入前应确认机场后台提供的格式匹配。"
+  },
+  {
+    "question": "使用 Stash 时必须开启 HTTPS 解密（MitM）吗？",
+    "answer": "完全不需要。普通的规则分流代理根本用不到 MitM 根证书；仅在极少数需要调试或特定脚本的场景下才涉及，普通用户应避免安装来路不明的证书。"
+  },
+  {
+    "question": "Stash 在后台用着用着自己断开，常见原因是什么？",
+    "answer": "最常见是订阅/规则集过大触发了 iOS Network Extension 的 Jetsam 内存限制，或是蜂窝/Wi-Fi 切换及低电量模式导致。可精简远程规则集后再观察。"
+  },
+  {
+    "question": "隐形人、SOGO云等专属客户端品牌能导入 Stash 吗？",
+    "answer": "按现有资料不能。隐形人、灵猫网络、SOGO云、闪跃、全球云 5 家均被标为 F 级（明确不提供第三方订阅链接）。"
+  }
+]

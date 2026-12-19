@@ -1,0 +1,50 @@
+[
+  {
+    "question": "v2rayNG 和 v2rayN 有什么区别？可以互相通用安装包吗？",
+    "answer": "不能通用。依据本站 SRC-05 记录，v2rayNG 是面向 Android 的移动客户端（官方仓库 2dust/v2rayNG，支持 Xray 与 v2fly 核心），v2rayN 则是面向 Windows、macOS 与 Linux 的桌面多核心客户端（官方仓库 2dust/v2rayN）。二者同属 2dust 生态但软件形态与运行平台完全不同，不要下载任何第三方网站标注的“v2rayN 安卓版”。"
+  },
+  {
+    "question": "下载 v2rayNG 的 APK 时，该选 arm64-v8a、armeabi-v7a、x86_64 还是 universal？",
+    "answer": "近 6–8 年绝大多数主流 Android 手机和平板都应优先选择 arm64-v8a，体积小且原生性能最优；老旧 32 位手机或预装 32 位系统的电视盒子需要选 armeabi-v7a；x86_64 仅适用于模拟器或 x86 架构平板。如果不确定目标设备架构，可选体积更大但兼容性最省心的 universal 通用包。有电脑时可用 adb shell getprop ro.product.cpu.abilist 确认真实 ABI。"
+  },
+  {
+    "question": "NekoBox for Android 还能继续在 Google Play 下载使用吗？怎么迁移到 v2rayNG？",
+    "answer": "强烈不建议继续使用。依据本站 SRC-05 记录，原开源项目 MatsuriDayo/NekoBoxForAndroid 已于 2026-11-21 归档停止维护，且原资料记录了其同名 Google Play 版本被第三方控制的警告。迁移时建议先登录官方机场后台确认并重新复制有效的通用/V2Ray 订阅链接，安装校验过的官方 v2rayNG（或 FlClash、CMFA、Hiddify、Karing、SFA），验收连接正常后再卸载旧版 NekoBox。"
+  },
+  {
+    "question": "为什么把机场的 Clash YAML 订阅链接导入 v2rayNG 经常失败或节点为空？",
+    "answer": "因为 v2rayNG 原生面向 Base64 编码的 URI 节点列表（vless://、vmess://、trojan://、ss:// 等）、二维码与单节点分享链接，而不是完整的 Clash/Mihomo YAML 策略配置文件。当你把纯 Clash YAML 链接直接填入 v2rayNG 时，通常会出现无法解析或节点为 0。请回机场后台获取通用/V2Ray 订阅入口，或直接改用 FlClash、Clash Meta for Android（CMFA）等原生支持 YAML 的客户端。"
+  },
+  {
+    "question": "怎么验证手里的 v2rayNG APK 是不是官方正版、有没有被篡改？",
+    "answer": "首先确保下载来源是官方 GitHub 仓库 2dust/v2rayNG 的 Releases 页面，远离搜索结果中的“破解版/中文整合版”下载站和不明 .xapk 包。下载后可在电脑用 shasum -a 256 比对官方校验值，用 aapt dump badging 查看真实包名与 ABI，并用 apksigner verify --print-certs 检查新旧版本签名指纹是否一致；升级若提示签名冲突务必先暂停核查。"
+  },
+  {
+    "question": "为什么手机右上角显示 VPN 钥匙图标，却还是打不开任何国外网站？",
+    "answer": "钥匙图标仅代表 Android 系统已成功创建 VpnService 虚拟隧道，不代表远程节点已经连通。常见原因包括：机场订阅到期/流量耗尽、开启了与分流冲突的“私密 DNS（Private DNS）”、本机系统时间偏差导致 VMess/TLS 握手失败、误勾了“阻止未使用 VPN 的连接”导致未代理请求被锁死，或节点协议与当前内核版本不匹配。"
+  },
+  {
+    "question": "小米 HyperOS、华为 HarmonyOS、OPPO ColorOS、三星 OneUI 锁屏后 v2rayNG 总是掉线怎么办？",
+    "answer": "这是 Android Doze 休眠叠加国产定制 ROM 激进后台查杀所致。应将 v2rayNG 的电池/省电策略改为“无限制/允许完全后台行为”、开启自启动与关联启动、在最近任务界面将卡片加锁、授予 Android 13/14+ 的常驻通知权限、关闭“睡眠待机优化”，且平时不要顺手划掉 v2rayNG 后台卡片。三星用户还需将其加入“从不休眠的应用”列表。"
+  },
+  {
+    "question": "Android 系统设置里的“私密 DNS（Private DNS）”会影响 v2rayNG 吗？",
+    "answer": "会。如果手动填入了海外 DoT 主机名（如 dns.google），连接代理前可能连 DNS 解析本身都失败，导致整机显示无网络；连接后 853 端口的私密 DNS 也可能绕过客户端的 DNS 分流接管，造成解析超时或地区判断错误。排查奇怪的断网问题时，建议先将系统私密 DNS 临时切换为“关闭”，再重连测试。"
+  },
+  {
+    "question": "v2rayNG 的分应用代理该选白名单还是黑名单？",
+    "answer": "大多数日常用户建议从白名单模式起步（仅勾选需要走代理的海外 App、浏览器及必要的 Google Play 服务框架），这样可以彻底避免银行、政务、外卖与国内视频软件受干扰，也最省电省流量。如果重度使用大量海外工具，可切换黑名单模式，但务必手动绕过银行与大流量云盘/视频软件，并确保开启“绕过局域网”以保护投屏和 NAS。"
+  },
+  {
+    "question": "手机开着 v2rayNG 时，能通过 Wi-Fi 热点把代理分享给电脑或平板吗？",
+    "answer": "默认不能。Android 系统的 Wi-Fi 热点转发流量不经过手机本机的 VpnService 虚拟隧道，所以连接热点的电脑仍会走本地直连网络。多设备使用最稳妥的方案是在每台设备上分别安装对应客户端（如电脑装 v2rayN 或 Clash Verge Rev），或在家庭路由器端部署 OpenWrt 等网关。"
+  },
+  {
+    "question": "从 Wi-Fi 走到 5G 蜂窝网络时 v2rayNG 断流，或 Hysteria 2 在 5G 下不稳定怎么办？",
+    "answer": "Wi-Fi 与 5G 切换会导致出口 IP、网关与 MTU 变化，原有的长连接或 QUIC/UDP 会话可能进入半开假死状态，可短暂开关一次 v2rayNG 重建连接。部分运营商 5G 网络对 UDP 存在限速或干扰，如果在 5G 下 Hysteria 2 波动明显，建议对照切换同品牌的 TCP 类协议节点（如 VLESS、Trojan、Shadowsocks）测试。"
+  },
+  {
+    "question": "光速云、小明 Cloud、快狸、隐形人等品牌都能导入 v2rayNG 吗？",
+    "answer": "需严格区分等级：隐形人、灵猫网络、SOGO云、闪跃、全球云 5 家在矩阵中均为 F 级（专属客户端不提供订阅链接），明确不能导入 v2rayNG；无忧链接与 Firefly 2 家为 E 级（资料描述冲突待核实）；光速云（C）、小明 Cloud（C）、快狸（D）虽是资料客户端字段明确提及 Clash 的 3 家（仅代表当前资料字段覆盖情况，不代表市场上仅这 3 家支持 Clash），但三者在 v2rayNG 专属矩阵行仍为 G 级待核实，且快狸限定 Clash/Shadowrocket 仅限一次性订阅、普通月付不可判支持；光速云 2026-08-19 快照另见 Shadowsocks 与 VLESS/AnyTLS，导入前请确认通用 URI 订阅及协议版本支持。"
+  }
+]

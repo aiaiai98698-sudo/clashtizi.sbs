@@ -1,0 +1,38 @@
+[
+  {
+    "id": "MISS-01",
+    "scope": "all_34_brands",
+    "item": "当前在售状态、官网最新域名与退款条款独立核验",
+    "status": "pending"
+  },
+  {
+    "id": "MISS-02",
+    "scope": "client_compatibility",
+    "item": "覆盖全部OS与具体客户端版本的本站独立安装/连接实测（当前0条A级实测，仅有资料级C/D/E/F/G与历史测速图）",
+    "status": "pending"
+  },
+  {
+    "id": "MISS-03",
+    "scope": "kuaili",
+    "item": "支持Clash/Shadowrocket的一次性订阅价格表与额度细则",
+    "status": "pending"
+  },
+  {
+    "id": "MISS-04",
+    "scope": "speedtest_pack",
+    "item": "测试执行环境、运营商基础带宽、失败重试规则与原始机器可读CSV/JSON",
+    "status": "pending"
+  },
+  {
+    "id": "MISS-05",
+    "scope": "cross_site_dedup",
+    "item": "暂无授权跨站正文样本，跨站查重仅完成站内检测",
+    "status": "not_available"
+  },
+  {
+    "id": "MISS-06",
+    "scope": "search_metrics",
+    "item": "未接入Google Search Console / Bing Webmaster Tools真实查询数据，关键词无伪造搜索量",
+    "status": "pending"
+  }
+]

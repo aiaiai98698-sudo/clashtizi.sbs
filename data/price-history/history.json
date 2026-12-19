@@ -1,0 +1,1626 @@
+[
+  {
+    "snapshotDate": "2026-12-19",
+    "source": "SRC-01 / SRC-02",
+    "note": "首次建库基准快照；未在无历史依据的情况下编造过往涨跌曲线。",
+    "entries": [
+      {
+        "brandId": "guangsuyun",
+        "planId": "guangsuyun-p01",
+        "priceCny": 25.0,
+        "billingCycle": "monthly",
+        "trafficGb": 168.0
+      },
+      {
+        "brandId": "guangsuyun",
+        "planId": "guangsuyun-p02",
+        "priceCny": 34.0,
+        "billingCycle": "monthly",
+        "trafficGb": 268.0
+      },
+      {
+        "brandId": "guangsuyun",
+        "planId": "guangsuyun-p03",
+        "priceCny": 68.0,
+        "billingCycle": "monthly",
+        "trafficGb": 568.0
+      },
+      {
+        "brandId": "guangsuyun",
+        "planId": "guangsuyun-p04",
+        "priceCny": 138.0,
+        "billingCycle": "monthly",
+        "trafficGb": 900.0
+      },
+      {
+        "brandId": "guangsuyun",
+        "planId": "guangsuyun-p05",
+        "priceCny": 680.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "guangsuyun",
+        "planId": "guangsuyun-p06",
+        "priceCny": 99.0,
+        "billingCycle": "yearly",
+        "trafficGb": 69.0
+      },
+      {
+        "brandId": "guangsuyun",
+        "planId": "guangsuyun-p07",
+        "priceCny": 147.0,
+        "billingCycle": "one-time",
+        "trafficGb": 247.0
+      },
+      {
+        "brandId": "twilight",
+        "planId": "twilight-p01",
+        "priceCny": 20.0,
+        "billingCycle": "monthly",
+        "trafficGb": 120.0
+      },
+      {
+        "brandId": "twilight",
+        "planId": "twilight-p02",
+        "priceCny": 40.0,
+        "billingCycle": "monthly",
+        "trafficGb": 240.0
+      },
+      {
+        "brandId": "twilight",
+        "planId": "twilight-p03",
+        "priceCny": 100.0,
+        "billingCycle": "monthly",
+        "trafficGb": 700.0
+      },
+      {
+        "brandId": "twilight",
+        "planId": "twilight-p04",
+        "priceCny": 180.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1500.0
+      },
+      {
+        "brandId": "twilight",
+        "planId": "twilight-p05",
+        "priceCny": 600.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "twilight",
+        "planId": "twilight-p06",
+        "priceCny": 109.0,
+        "billingCycle": "yearly",
+        "trafficGb": 70.0
+      },
+      {
+        "brandId": "twilight",
+        "planId": "twilight-p07",
+        "priceCny": 219.0,
+        "billingCycle": "one-time",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "twilight",
+        "planId": "twilight-p08",
+        "priceCny": 529.0,
+        "billingCycle": "one-time",
+        "trafficGb": 400.0
+      },
+      {
+        "brandId": "twilight",
+        "planId": "twilight-p09",
+        "priceCny": 959.0,
+        "billingCycle": "one-time",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "flycat",
+        "planId": "flycat-p01",
+        "priceCny": 25.0,
+        "billingCycle": "monthly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "flycat",
+        "planId": "flycat-p02",
+        "priceCny": 45.0,
+        "billingCycle": "monthly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "flycat",
+        "planId": "flycat-p03",
+        "priceCny": 85.0,
+        "billingCycle": "monthly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "flycat",
+        "planId": "flycat-p04",
+        "priceCny": 150.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "flycat",
+        "planId": "flycat-p05",
+        "priceCny": 550.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "flycat",
+        "planId": "flycat-p06",
+        "priceCny": 84.0,
+        "billingCycle": "yearly",
+        "trafficGb": 50.0
+      },
+      {
+        "brandId": "flycat",
+        "planId": "flycat-p07",
+        "priceCny": 680.0,
+        "billingCycle": "one-time",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "breezenet",
+        "planId": "breezenet-p01",
+        "priceCny": 27.0,
+        "billingCycle": "monthly",
+        "trafficGb": 200.0
+      },
+      {
+        "brandId": "breezenet",
+        "planId": "breezenet-p02",
+        "priceCny": 57.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "breezenet",
+        "planId": "breezenet-p03",
+        "priceCny": 127.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1200.0
+      },
+      {
+        "brandId": "breezenet",
+        "planId": "breezenet-p04",
+        "priceCny": 137.0,
+        "billingCycle": "yearly",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "breezenet",
+        "planId": "breezenet-p05",
+        "priceCny": 200.0,
+        "billingCycle": "one-time",
+        "trafficGb": 270.0
+      },
+      {
+        "brandId": "breezenet",
+        "planId": "breezenet-p06",
+        "priceCny": 370.0,
+        "billingCycle": "one-time",
+        "trafficGb": 570.0
+      },
+      {
+        "brandId": "xingdaomeng",
+        "planId": "xingdaomeng-p01",
+        "priceCny": 25.0,
+        "billingCycle": "monthly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "xingdaomeng",
+        "planId": "xingdaomeng-p02",
+        "priceCny": 50.0,
+        "billingCycle": "monthly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "xingdaomeng",
+        "planId": "xingdaomeng-p03",
+        "priceCny": 70.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "xingdaomeng",
+        "planId": "xingdaomeng-p04",
+        "priceCny": 130.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "xingdaomeng",
+        "planId": "xingdaomeng-p05",
+        "priceCny": 680.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "xingdaomeng",
+        "planId": "xingdaomeng-p06",
+        "priceCny": 96.0,
+        "billingCycle": "yearly",
+        "trafficGb": 60.0
+      },
+      {
+        "brandId": "xingdaomeng",
+        "planId": "xingdaomeng-p07",
+        "priceCny": 100.0,
+        "billingCycle": "one-time",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "xingdaomeng",
+        "planId": "xingdaomeng-p08",
+        "priceCny": 300.0,
+        "billingCycle": "one-time",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "xingdaomeng",
+        "planId": "xingdaomeng-p09",
+        "priceCny": 600.0,
+        "billingCycle": "one-time",
+        "trafficGb": 1024.0
+      },
+      {
+        "brandId": "invisible",
+        "planId": "invisible-p01",
+        "priceCny": 24.0,
+        "billingCycle": "monthly",
+        "trafficGb": 144.0
+      },
+      {
+        "brandId": "invisible",
+        "planId": "invisible-p02",
+        "priceCny": 48.0,
+        "billingCycle": "monthly",
+        "trafficGb": 360.0
+      },
+      {
+        "brandId": "invisible",
+        "planId": "invisible-p03",
+        "priceCny": 105.0,
+        "billingCycle": "monthly",
+        "trafficGb": 750.0
+      },
+      {
+        "brandId": "invisible",
+        "planId": "invisible-p04",
+        "priceCny": 185.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1638.4
+      },
+      {
+        "brandId": "invisible",
+        "planId": "invisible-p05",
+        "priceCny": 680.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "invisible",
+        "planId": "invisible-p06",
+        "priceCny": 109.0,
+        "billingCycle": "yearly",
+        "trafficGb": 80.0
+      },
+      {
+        "brandId": "invisible",
+        "planId": "invisible-p07",
+        "priceCny": 229.0,
+        "billingCycle": "one-time",
+        "trafficGb": 160.0
+      },
+      {
+        "brandId": "invisible",
+        "planId": "invisible-p08",
+        "priceCny": 549.0,
+        "billingCycle": "one-time",
+        "trafficGb": 420.0
+      },
+      {
+        "brandId": "invisible",
+        "planId": "invisible-p09",
+        "priceCny": 1199.0,
+        "billingCycle": "one-time",
+        "trafficGb": 1024.0
+      },
+      {
+        "brandId": "u1s1",
+        "planId": "u1s1-p01",
+        "priceCny": 20.0,
+        "billingCycle": "monthly",
+        "trafficGb": 120.0
+      },
+      {
+        "brandId": "u1s1",
+        "planId": "u1s1-p02",
+        "priceCny": 40.0,
+        "billingCycle": "monthly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "u1s1",
+        "planId": "u1s1-p03",
+        "priceCny": 100.0,
+        "billingCycle": "monthly",
+        "trafficGb": 700.0
+      },
+      {
+        "brandId": "u1s1",
+        "planId": "u1s1-p04",
+        "priceCny": 180.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1500.0
+      },
+      {
+        "brandId": "u1s1",
+        "planId": "u1s1-p05",
+        "priceCny": 96.0,
+        "billingCycle": "yearly",
+        "trafficGb": 60.0
+      },
+      {
+        "brandId": "weitu",
+        "planId": "weitu-p01",
+        "priceCny": 14.9,
+        "billingCycle": "monthly",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "weitu",
+        "planId": "weitu-p02",
+        "priceCny": 19.9,
+        "billingCycle": "monthly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "weitu",
+        "planId": "weitu-p03",
+        "priceCny": 29.9,
+        "billingCycle": "monthly",
+        "trafficGb": 200.0
+      },
+      {
+        "brandId": "weitu",
+        "planId": "weitu-p04",
+        "priceCny": 59.9,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "weitu",
+        "planId": "weitu-p05",
+        "priceCny": 119.9,
+        "billingCycle": "monthly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "weitu",
+        "planId": "weitu-p06",
+        "priceCny": 120.0,
+        "billingCycle": "yearly",
+        "trafficGb": 75.0
+      },
+      {
+        "brandId": "weitu",
+        "planId": "weitu-p07",
+        "priceCny": 79.9,
+        "billingCycle": "yearly",
+        "trafficGb": 45.0
+      },
+      {
+        "brandId": "weitu",
+        "planId": "weitu-p08",
+        "priceCny": 100.0,
+        "billingCycle": "one-time",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "weitu",
+        "planId": "weitu-p09",
+        "priceCny": 160.0,
+        "billingCycle": "one-time",
+        "trafficGb": 200.0
+      },
+      {
+        "brandId": "weitu",
+        "planId": "weitu-p10",
+        "priceCny": 340.0,
+        "billingCycle": "one-time",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "kuaili",
+        "planId": "kuaili-p01",
+        "priceCny": 15.0,
+        "billingCycle": "monthly",
+        "trafficGb": 50.0
+      },
+      {
+        "brandId": "kuaili",
+        "planId": "kuaili-p02",
+        "priceCny": 22.0,
+        "billingCycle": "monthly",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "kuaili",
+        "planId": "kuaili-p03",
+        "priceCny": 35.0,
+        "billingCycle": "monthly",
+        "trafficGb": 250.0
+      },
+      {
+        "brandId": "kuaili",
+        "planId": "kuaili-p04",
+        "priceCny": 95.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "kuaili",
+        "planId": "kuaili-p05",
+        "priceCny": 180.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1024.0
+      },
+      {
+        "brandId": "kuaili",
+        "planId": "kuaili-p06",
+        "priceCny": 120.0,
+        "billingCycle": "yearly",
+        "trafficGb": 30.0
+      },
+      {
+        "brandId": "ermaoyun",
+        "planId": "ermaoyun-p01",
+        "priceCny": 20.0,
+        "billingCycle": "monthly",
+        "trafficGb": 130.0
+      },
+      {
+        "brandId": "ermaoyun",
+        "planId": "ermaoyun-p02",
+        "priceCny": 40.0,
+        "billingCycle": "monthly",
+        "trafficGb": 230.0
+      },
+      {
+        "brandId": "ermaoyun",
+        "planId": "ermaoyun-p03",
+        "priceCny": 80.0,
+        "billingCycle": "monthly",
+        "trafficGb": 430.0
+      },
+      {
+        "brandId": "ermaoyun",
+        "planId": "ermaoyun-p04",
+        "priceCny": 160.0,
+        "billingCycle": "monthly",
+        "trafficGb": 850.0
+      },
+      {
+        "brandId": "ermaoyun",
+        "planId": "ermaoyun-p05",
+        "priceCny": 89.0,
+        "billingCycle": "yearly",
+        "trafficGb": 60.0
+      },
+      {
+        "brandId": "ermaoyun",
+        "planId": "ermaoyun-p06",
+        "priceCny": 99.0,
+        "billingCycle": "one-time",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "roxi",
+        "planId": "roxi-p01",
+        "priceCny": 18.75,
+        "billingCycle": "monthly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "roxi",
+        "planId": "roxi-p02",
+        "priceCny": 51.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "roxi",
+        "planId": "roxi-p03",
+        "priceCny": 180.0,
+        "billingCycle": "yearly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "roxi",
+        "planId": "roxi-p04",
+        "priceCny": 37.5,
+        "billingCycle": "monthly",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "roxi",
+        "planId": "roxi-p05",
+        "priceCny": 95.62,
+        "billingCycle": "quarterly",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "roxi",
+        "planId": "roxi-p06",
+        "priceCny": 360.0,
+        "billingCycle": "yearly",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "xiaoming-cloud",
+        "planId": "xiaoming-cloud-p01",
+        "priceCny": 5.0,
+        "billingCycle": "monthly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "xiaoming-cloud",
+        "planId": "xiaoming-cloud-p02",
+        "priceCny": 7.9,
+        "billingCycle": "monthly",
+        "trafficGb": 1500.0
+      },
+      {
+        "brandId": "xiaoming-cloud",
+        "planId": "xiaoming-cloud-p03",
+        "priceCny": 16.0,
+        "billingCycle": "monthly",
+        "trafficGb": 3000.0
+      },
+      {
+        "brandId": "xiaoming-cloud",
+        "planId": "xiaoming-cloud-p04",
+        "priceCny": 20.0,
+        "billingCycle": "yearly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "xiaoming-cloud",
+        "planId": "xiaoming-cloud-p05",
+        "priceCny": 40.0,
+        "billingCycle": "yearly",
+        "trafficGb": 2000.0
+      },
+      {
+        "brandId": "worryfree",
+        "planId": "worryfree-p01",
+        "priceCny": 19.0,
+        "billingCycle": "monthly",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "worryfree",
+        "planId": "worryfree-p02",
+        "priceCny": 33.0,
+        "billingCycle": "monthly",
+        "trafficGb": 200.0
+      },
+      {
+        "brandId": "worryfree",
+        "planId": "worryfree-p03",
+        "priceCny": 77.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "worryfree",
+        "planId": "worryfree-p04",
+        "priceCny": 117.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "worryfree",
+        "planId": "worryfree-p05",
+        "priceCny": 79.0,
+        "billingCycle": "yearly",
+        "trafficGb": 40.0
+      },
+      {
+        "brandId": "worryfree",
+        "planId": "worryfree-p06",
+        "priceCny": 108.0,
+        "billingCycle": "one-time",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "worryfree",
+        "planId": "worryfree-p07",
+        "priceCny": 298.0,
+        "billingCycle": "one-time",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p01",
+        "priceCny": 25.0,
+        "billingCycle": "monthly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p02",
+        "priceCny": 45.0,
+        "billingCycle": "monthly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p03",
+        "priceCny": 85.0,
+        "billingCycle": "monthly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p04",
+        "priceCny": 150.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p05",
+        "priceCny": 96.0,
+        "billingCycle": "yearly",
+        "trafficGb": 60.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p06",
+        "priceCny": 100.0,
+        "billingCycle": "one-time",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p07",
+        "priceCny": 67.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p08",
+        "priceCny": 121.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p09",
+        "priceCny": 229.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p10",
+        "priceCny": 400.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p11",
+        "priceCny": 127.0,
+        "billingCycle": "yearly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p12",
+        "priceCny": 229.0,
+        "billingCycle": "yearly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p13",
+        "priceCny": 433.0,
+        "billingCycle": "yearly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p14",
+        "priceCny": 750.0,
+        "billingCycle": "yearly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p15",
+        "priceCny": 240.0,
+        "billingCycle": "yearly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p16",
+        "priceCny": 432.0,
+        "billingCycle": "yearly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p17",
+        "priceCny": 816.0,
+        "billingCycle": "yearly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p18",
+        "priceCny": 1360.0,
+        "billingCycle": "yearly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p19",
+        "priceCny": 420.0,
+        "billingCycle": "yearly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p20",
+        "priceCny": 756.0,
+        "billingCycle": "yearly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p21",
+        "priceCny": 1428.0,
+        "billingCycle": "yearly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p22",
+        "priceCny": 2399.0,
+        "billingCycle": "yearly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p23",
+        "priceCny": 540.0,
+        "billingCycle": "yearly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p24",
+        "priceCny": 972.0,
+        "billingCycle": "yearly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p25",
+        "priceCny": 1836.0,
+        "billingCycle": "yearly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "firefly",
+        "planId": "firefly-p26",
+        "priceCny": 3119.0,
+        "billingCycle": "yearly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "civetnet",
+        "planId": "civetnet-p01",
+        "priceCny": 25.0,
+        "billingCycle": "monthly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "civetnet",
+        "planId": "civetnet-p02",
+        "priceCny": 45.0,
+        "billingCycle": "monthly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "civetnet",
+        "planId": "civetnet-p03",
+        "priceCny": 125.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "civetnet",
+        "planId": "civetnet-p04",
+        "priceCny": 85.0,
+        "billingCycle": "yearly",
+        "trafficGb": 45.0
+      },
+      {
+        "brandId": "civetnet",
+        "planId": "civetnet-p05",
+        "priceCny": 195.0,
+        "billingCycle": "yearly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "civetnet",
+        "planId": "civetnet-p06",
+        "priceCny": 295.0,
+        "billingCycle": "yearly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "yifanyun",
+        "planId": "yifanyun-p01",
+        "priceCny": 20.0,
+        "billingCycle": "monthly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "yifanyun",
+        "planId": "yifanyun-p02",
+        "priceCny": 35.0,
+        "billingCycle": "monthly",
+        "trafficGb": 350.0
+      },
+      {
+        "brandId": "yifanyun",
+        "planId": "yifanyun-p03",
+        "priceCny": 55.0,
+        "billingCycle": "monthly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "yifanyun",
+        "planId": "yifanyun-p04",
+        "priceCny": 95.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1228.8
+      },
+      {
+        "brandId": "yifanyun",
+        "planId": "yifanyun-p05",
+        "priceCny": 98.0,
+        "billingCycle": "yearly",
+        "trafficGb": 60.0
+      },
+      {
+        "brandId": "yifanyun",
+        "planId": "yifanyun-p06",
+        "priceCny": 100.0,
+        "billingCycle": "one-time",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "yifanyun",
+        "planId": "yifanyun-p07",
+        "priceCny": 200.0,
+        "billingCycle": "one-time",
+        "trafficGb": 250.0
+      },
+      {
+        "brandId": "yifanyun",
+        "planId": "yifanyun-p08",
+        "priceCny": 400.0,
+        "billingCycle": "one-time",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "sogoyun",
+        "planId": "sogoyun-p01",
+        "priceCny": 25.0,
+        "billingCycle": "monthly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "sogoyun",
+        "planId": "sogoyun-p02",
+        "priceCny": 45.0,
+        "billingCycle": "monthly",
+        "trafficGb": 350.0
+      },
+      {
+        "brandId": "sogoyun",
+        "planId": "sogoyun-p03",
+        "priceCny": 80.0,
+        "billingCycle": "monthly",
+        "trafficGb": 550.0
+      },
+      {
+        "brandId": "sogoyun",
+        "planId": "sogoyun-p04",
+        "priceCny": 150.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1126.4
+      },
+      {
+        "brandId": "sogoyun",
+        "planId": "sogoyun-p05",
+        "priceCny": 98.0,
+        "billingCycle": "yearly",
+        "trafficGb": 60.0
+      },
+      {
+        "brandId": "sogoyun",
+        "planId": "sogoyun-p06",
+        "priceCny": 120.0,
+        "billingCycle": "one-time",
+        "trafficGb": 120.0
+      },
+      {
+        "brandId": "sogoyun",
+        "planId": "sogoyun-p07",
+        "priceCny": 220.0,
+        "billingCycle": "one-time",
+        "trafficGb": 250.0
+      },
+      {
+        "brandId": "sogoyun",
+        "planId": "sogoyun-p08",
+        "priceCny": 450.0,
+        "billingCycle": "one-time",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "sogoyun",
+        "planId": "sogoyun-p09",
+        "priceCny": 850.0,
+        "billingCycle": "one-time",
+        "trafficGb": 1024.0
+      },
+      {
+        "brandId": "flashleap",
+        "planId": "flashleap-p01",
+        "priceCny": 24.0,
+        "billingCycle": "monthly",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "flashleap",
+        "planId": "flashleap-p02",
+        "priceCny": 44.0,
+        "billingCycle": "monthly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "flashleap",
+        "planId": "flashleap-p03",
+        "priceCny": 84.0,
+        "billingCycle": "monthly",
+        "trafficGb": 600.0
+      },
+      {
+        "brandId": "flashleap",
+        "planId": "flashleap-p04",
+        "priceCny": 134.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "flashleap",
+        "planId": "flashleap-p05",
+        "priceCny": 96.0,
+        "billingCycle": "yearly",
+        "trafficGb": 60.0
+      },
+      {
+        "brandId": "globalcloud",
+        "planId": "globalcloud-p01",
+        "priceCny": 20.0,
+        "billingCycle": "monthly",
+        "trafficGb": 120.0
+      },
+      {
+        "brandId": "globalcloud",
+        "planId": "globalcloud-p02",
+        "priceCny": 40.0,
+        "billingCycle": "monthly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "globalcloud",
+        "planId": "globalcloud-p03",
+        "priceCny": 100.0,
+        "billingCycle": "monthly",
+        "trafficGb": 700.0
+      },
+      {
+        "brandId": "globalcloud",
+        "planId": "globalcloud-p04",
+        "priceCny": 180.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1500.0
+      },
+      {
+        "brandId": "globalcloud",
+        "planId": "globalcloud-p05",
+        "priceCny": 680.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "globalcloud",
+        "planId": "globalcloud-p06",
+        "priceCny": 99.0,
+        "billingCycle": "yearly",
+        "trafficGb": 59.0
+      },
+      {
+        "brandId": "globalcloud",
+        "planId": "globalcloud-p07",
+        "priceCny": 100.0,
+        "billingCycle": "one-time",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "globalcloud",
+        "planId": "globalcloud-p08",
+        "priceCny": 360.0,
+        "billingCycle": "one-time",
+        "trafficGb": 400.0
+      },
+      {
+        "brandId": "globalcloud",
+        "planId": "globalcloud-p09",
+        "priceCny": 700.0,
+        "billingCycle": "one-time",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p01",
+        "priceCny": 20.0,
+        "billingCycle": "monthly",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p02",
+        "priceCny": 50.0,
+        "billingCycle": "monthly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p03",
+        "priceCny": 100.0,
+        "billingCycle": "monthly",
+        "trafficGb": 700.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p04",
+        "priceCny": 180.0,
+        "billingCycle": "monthly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p05",
+        "priceCny": 620.0,
+        "billingCycle": "monthly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p06",
+        "priceCny": 57.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p07",
+        "priceCny": 142.5,
+        "billingCycle": "quarterly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p08",
+        "priceCny": 285.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 700.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p09",
+        "priceCny": 513.0,
+        "billingCycle": "quarterly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p10",
+        "priceCny": 108.0,
+        "billingCycle": "yearly",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p11",
+        "priceCny": 270.0,
+        "billingCycle": "yearly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p12",
+        "priceCny": 540.0,
+        "billingCycle": "yearly",
+        "trafficGb": 700.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p13",
+        "priceCny": 972.0,
+        "billingCycle": "yearly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p14",
+        "priceCny": 204.0,
+        "billingCycle": "yearly",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p15",
+        "priceCny": 510.0,
+        "billingCycle": "yearly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p16",
+        "priceCny": 1020.0,
+        "billingCycle": "yearly",
+        "trafficGb": 700.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p17",
+        "priceCny": 1836.0,
+        "billingCycle": "yearly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p18",
+        "priceCny": 99.0,
+        "billingCycle": "yearly",
+        "trafficGb": 70.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p19",
+        "priceCny": 384.0,
+        "billingCycle": "yearly",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p20",
+        "priceCny": 960.0,
+        "billingCycle": "yearly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p21",
+        "priceCny": 1920.0,
+        "billingCycle": "yearly",
+        "trafficGb": 700.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p22",
+        "priceCny": 3456.0,
+        "billingCycle": "yearly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p23",
+        "priceCny": 540.0,
+        "billingCycle": "yearly",
+        "trafficGb": 100.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p24",
+        "priceCny": 1350.0,
+        "billingCycle": "yearly",
+        "trafficGb": 300.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p25",
+        "priceCny": 2700.0,
+        "billingCycle": "yearly",
+        "trafficGb": 700.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p26",
+        "priceCny": 4860.0,
+        "billingCycle": "yearly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p27",
+        "priceCny": 199.0,
+        "billingCycle": "one-time",
+        "trafficGb": 150.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p28",
+        "priceCny": 499.0,
+        "billingCycle": "one-time",
+        "trafficGb": 400.0
+      },
+      {
+        "brandId": "lingdongcloud",
+        "planId": "lingdongcloud-p29",
+        "priceCny": 899.0,
+        "billingCycle": "one-time",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p01",
+        "priceCny": 120.0,
+        "billingCycle": "monthly",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p02",
+        "priceCny": 200.0,
+        "billingCycle": "monthly",
+        "trafficGb": 2000.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p03",
+        "priceCny": 640.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p04",
+        "priceCny": 70.0,
+        "billingCycle": "monthly",
+        "trafficGb": 450.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p05",
+        "priceCny": 30.0,
+        "billingCycle": "monthly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p06",
+        "priceCny": 342.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p07",
+        "priceCny": 570.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 2000.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p08",
+        "priceCny": 199.5,
+        "billingCycle": "quarterly",
+        "trafficGb": 450.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p09",
+        "priceCny": 85.5,
+        "billingCycle": "quarterly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p10",
+        "priceCny": 648.0,
+        "billingCycle": "yearly",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p11",
+        "priceCny": 1080.0,
+        "billingCycle": "yearly",
+        "trafficGb": 2000.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p12",
+        "priceCny": 378.0,
+        "billingCycle": "yearly",
+        "trafficGb": 450.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p13",
+        "priceCny": 162.0,
+        "billingCycle": "yearly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p14",
+        "priceCny": 1224.0,
+        "billingCycle": "yearly",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p15",
+        "priceCny": 2040.0,
+        "billingCycle": "yearly",
+        "trafficGb": 2000.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p16",
+        "priceCny": 119.0,
+        "billingCycle": "yearly",
+        "trafficGb": 80.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p17",
+        "priceCny": 714.0,
+        "billingCycle": "yearly",
+        "trafficGb": 450.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p18",
+        "priceCny": 306.0,
+        "billingCycle": "yearly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p19",
+        "priceCny": 2304.0,
+        "billingCycle": "yearly",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p20",
+        "priceCny": 3840.0,
+        "billingCycle": "yearly",
+        "trafficGb": 2000.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p21",
+        "priceCny": 1344.0,
+        "billingCycle": "yearly",
+        "trafficGb": 450.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p22",
+        "priceCny": 576.0,
+        "billingCycle": "yearly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p23",
+        "priceCny": 3240.0,
+        "billingCycle": "yearly",
+        "trafficGb": 800.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p24",
+        "priceCny": 5400.0,
+        "billingCycle": "yearly",
+        "trafficGb": 2000.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p25",
+        "priceCny": 1890.0,
+        "billingCycle": "yearly",
+        "trafficGb": 450.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p26",
+        "priceCny": 810.0,
+        "billingCycle": "yearly",
+        "trafficGb": null
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p27",
+        "priceCny": 239.0,
+        "billingCycle": "one-time",
+        "trafficGb": 180.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p28",
+        "priceCny": 569.0,
+        "billingCycle": "one-time",
+        "trafficGb": 450.0
+      },
+      {
+        "brandId": "wavenet",
+        "planId": "wavenet-p29",
+        "priceCny": 1099.0,
+        "billingCycle": "one-time",
+        "trafficGb": 900.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p01",
+        "priceCny": 15.0,
+        "billingCycle": "monthly",
+        "trafficGb": 72.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p02",
+        "priceCny": 25.0,
+        "billingCycle": "monthly",
+        "trafficGb": 120.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p03",
+        "priceCny": 50.0,
+        "billingCycle": "monthly",
+        "trafficGb": 250.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p04",
+        "priceCny": 100.0,
+        "billingCycle": "monthly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p05",
+        "priceCny": 200.0,
+        "billingCycle": "monthly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p06",
+        "priceCny": 70.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 120.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p07",
+        "priceCny": 145.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 250.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p08",
+        "priceCny": 290.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p09",
+        "priceCny": 580.0,
+        "billingCycle": "quarterly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p10",
+        "priceCny": 130.0,
+        "billingCycle": "yearly",
+        "trafficGb": 120.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p11",
+        "priceCny": 280.0,
+        "billingCycle": "yearly",
+        "trafficGb": 250.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p12",
+        "priceCny": 580.0,
+        "billingCycle": "yearly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p13",
+        "priceCny": 1150.0,
+        "billingCycle": "yearly",
+        "trafficGb": 1000.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p14",
+        "priceCny": 108.0,
+        "billingCycle": "yearly",
+        "trafficGb": 45.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p15",
+        "priceCny": 270.0,
+        "billingCycle": "yearly",
+        "trafficGb": 120.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p16",
+        "priceCny": 570.0,
+        "billingCycle": "yearly",
+        "trafficGb": 250.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p17",
+        "priceCny": 1100.0,
+        "billingCycle": "yearly",
+        "trafficGb": 500.0
+      },
+      {
+        "brandId": "edgenova",
+        "planId": "edgenova-p18",
+        "priceCny": 2300.0,
+        "billingCycle": "yearly",
+        "trafficGb": 1000.0
+      }
+    ]
+  }
+]

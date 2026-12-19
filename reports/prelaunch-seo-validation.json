@@ -1,0 +1,1232 @@
+{
+  "checkedAt": "2026-12-19",
+  "site": "https://clashtizi.sbs",
+  "indexableMode": true,
+  "totalHtmlPages": 135,
+  "sitemapUrlCount": 134,
+  "jsonLdCount": 97,
+  "gsyAffOk": 27,
+  "rssExists": true,
+  "pagefindExists": true,
+  "errorsCount": 0,
+  "warningsCount": 0,
+  "errors": [],
+  "warnings": [],
+  "urls": [
+    {
+      "path": "/404.html",
+      "expectedUrl": "https://clashtizi.sbs/404.html",
+      "robots": "noindex, nofollow",
+      "canonical": "",
+      "inSitemap": false,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/about/",
+      "expectedUrl": "https://clashtizi.sbs/about/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/about/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/ai/",
+      "expectedUrl": "https://clashtizi.sbs/ai/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/ai/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/ai/short-drama/",
+      "expectedUrl": "https://clashtizi.sbs/ai/short-drama/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/ai/short-drama/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/breezenet/",
+      "expectedUrl": "https://clashtizi.sbs/brands/breezenet/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/breezenet/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/civetnet/",
+      "expectedUrl": "https://clashtizi.sbs/brands/civetnet/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/civetnet/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/dalaoyun/",
+      "expectedUrl": "https://clashtizi.sbs/brands/dalaoyun/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/dalaoyun/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/edgenova/",
+      "expectedUrl": "https://clashtizi.sbs/brands/edgenova/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/edgenova/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/ermaoyun/",
+      "expectedUrl": "https://clashtizi.sbs/brands/ermaoyun/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/ermaoyun/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/firefly/",
+      "expectedUrl": "https://clashtizi.sbs/brands/firefly/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/firefly/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/flashleap/",
+      "expectedUrl": "https://clashtizi.sbs/brands/flashleap/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/flashleap/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/flycat/",
+      "expectedUrl": "https://clashtizi.sbs/brands/flycat/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/flycat/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/globalcloud/",
+      "expectedUrl": "https://clashtizi.sbs/brands/globalcloud/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/globalcloud/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/guangnianti/",
+      "expectedUrl": "https://clashtizi.sbs/brands/guangnianti/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/guangnianti/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/guangsuyun/",
+      "expectedUrl": "https://clashtizi.sbs/brands/guangsuyun/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/guangsuyun/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/huanqiuti/",
+      "expectedUrl": "https://clashtizi.sbs/brands/huanqiuti/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/huanqiuti/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/",
+      "expectedUrl": "https://clashtizi.sbs/brands/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/invisible/",
+      "expectedUrl": "https://clashtizi.sbs/brands/invisible/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/invisible/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/jilianyun/",
+      "expectedUrl": "https://clashtizi.sbs/brands/jilianyun/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/jilianyun/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/kexinyun/",
+      "expectedUrl": "https://clashtizi.sbs/brands/kexinyun/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/kexinyun/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/kuaili/",
+      "expectedUrl": "https://clashtizi.sbs/brands/kuaili/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/kuaili/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/lingdongcloud/",
+      "expectedUrl": "https://clashtizi.sbs/brands/lingdongcloud/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/lingdongcloud/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/liulianyun/",
+      "expectedUrl": "https://clashtizi.sbs/brands/liulianyun/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/liulianyun/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/roxi/",
+      "expectedUrl": "https://clashtizi.sbs/brands/roxi/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/roxi/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/shandianshu/",
+      "expectedUrl": "https://clashtizi.sbs/brands/shandianshu/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/shandianshu/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/shenxing/",
+      "expectedUrl": "https://clashtizi.sbs/brands/shenxing/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/shenxing/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/sogoyun/",
+      "expectedUrl": "https://clashtizi.sbs/brands/sogoyun/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/sogoyun/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/speedworld/",
+      "expectedUrl": "https://clashtizi.sbs/brands/speedworld/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/speedworld/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/tiziyun/",
+      "expectedUrl": "https://clashtizi.sbs/brands/tiziyun/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/tiziyun/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/twilight/",
+      "expectedUrl": "https://clashtizi.sbs/brands/twilight/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/twilight/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/u1s1/",
+      "expectedUrl": "https://clashtizi.sbs/brands/u1s1/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/u1s1/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/wavenet/",
+      "expectedUrl": "https://clashtizi.sbs/brands/wavenet/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/wavenet/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/weitu/",
+      "expectedUrl": "https://clashtizi.sbs/brands/weitu/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/weitu/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/worryfree/",
+      "expectedUrl": "https://clashtizi.sbs/brands/worryfree/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/worryfree/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/xiaoming-cloud/",
+      "expectedUrl": "https://clashtizi.sbs/brands/xiaoming-cloud/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/xiaoming-cloud/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/xingdaomeng/",
+      "expectedUrl": "https://clashtizi.sbs/brands/xingdaomeng/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/xingdaomeng/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/yifanyun/",
+      "expectedUrl": "https://clashtizi.sbs/brands/yifanyun/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/yifanyun/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/yunjiexian/",
+      "expectedUrl": "https://clashtizi.sbs/brands/yunjiexian/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/yunjiexian/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/brands/yuzoucloud/",
+      "expectedUrl": "https://clashtizi.sbs/brands/yuzoucloud/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/brands/yuzoucloud/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/clash-meta-for-android/",
+      "expectedUrl": "https://clashtizi.sbs/clients/clash-meta-for-android/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/clash-meta-for-android/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/clash-mi/",
+      "expectedUrl": "https://clashtizi.sbs/clients/clash-mi/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/clash-mi/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/clash-nyanpasu/",
+      "expectedUrl": "https://clashtizi.sbs/clients/clash-nyanpasu/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/clash-nyanpasu/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/clash-party/",
+      "expectedUrl": "https://clashtizi.sbs/clients/clash-party/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/clash-party/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/clash-verge-rev/",
+      "expectedUrl": "https://clashtizi.sbs/clients/clash-verge-rev/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/clash-verge-rev/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/flclash/",
+      "expectedUrl": "https://clashtizi.sbs/clients/flclash/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/flclash/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/hiddify/",
+      "expectedUrl": "https://clashtizi.sbs/clients/hiddify/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/hiddify/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/homeproxy/",
+      "expectedUrl": "https://clashtizi.sbs/clients/homeproxy/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/homeproxy/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/",
+      "expectedUrl": "https://clashtizi.sbs/clients/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/karing/",
+      "expectedUrl": "https://clashtizi.sbs/clients/karing/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/karing/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/nekobox-android/",
+      "expectedUrl": "https://clashtizi.sbs/clients/nekobox-android/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/nekobox-android/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/nikki/",
+      "expectedUrl": "https://clashtizi.sbs/clients/nikki/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/nikki/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/oneclick/",
+      "expectedUrl": "https://clashtizi.sbs/clients/oneclick/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/oneclick/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/openclash/",
+      "expectedUrl": "https://clashtizi.sbs/clients/openclash/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/openclash/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/passwall2/",
+      "expectedUrl": "https://clashtizi.sbs/clients/passwall2/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/passwall2/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/potatso/",
+      "expectedUrl": "https://clashtizi.sbs/clients/potatso/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/potatso/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/quantumult-x/",
+      "expectedUrl": "https://clashtizi.sbs/clients/quantumult-x/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/quantumult-x/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/shadowrocket/",
+      "expectedUrl": "https://clashtizi.sbs/clients/shadowrocket/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/shadowrocket/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/sing-box-android/",
+      "expectedUrl": "https://clashtizi.sbs/clients/sing-box-android/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/sing-box-android/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/sing-box-desktop/",
+      "expectedUrl": "https://clashtizi.sbs/clients/sing-box-desktop/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/sing-box-desktop/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/sing-box-ios/",
+      "expectedUrl": "https://clashtizi.sbs/clients/sing-box-ios/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/sing-box-ios/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/sing-box-macos/",
+      "expectedUrl": "https://clashtizi.sbs/clients/sing-box-macos/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/sing-box-macos/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/stash/",
+      "expectedUrl": "https://clashtizi.sbs/clients/stash/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/stash/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/streisand/",
+      "expectedUrl": "https://clashtizi.sbs/clients/streisand/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/streisand/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/surge-ios/",
+      "expectedUrl": "https://clashtizi.sbs/clients/surge-ios/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/surge-ios/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/surge-mac/",
+      "expectedUrl": "https://clashtizi.sbs/clients/surge-mac/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/surge-mac/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/v2raya/",
+      "expectedUrl": "https://clashtizi.sbs/clients/v2raya/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/v2raya/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/v2rayn/",
+      "expectedUrl": "https://clashtizi.sbs/clients/v2rayn/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/v2rayn/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/clients/v2rayng/",
+      "expectedUrl": "https://clashtizi.sbs/clients/v2rayng/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/clients/v2rayng/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/compatibility/device-limits/",
+      "expectedUrl": "https://clashtizi.sbs/compatibility/device-limits/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/compatibility/device-limits/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/compatibility/",
+      "expectedUrl": "https://clashtizi.sbs/compatibility/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/compatibility/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/compatibility/protocols/",
+      "expectedUrl": "https://clashtizi.sbs/compatibility/protocols/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/compatibility/protocols/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/compatibility/subscriptions/",
+      "expectedUrl": "https://clashtizi.sbs/compatibility/subscriptions/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/compatibility/subscriptions/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/contact/",
+      "expectedUrl": "https://clashtizi.sbs/contact/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/contact/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/devices/android/",
+      "expectedUrl": "https://clashtizi.sbs/devices/android/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/devices/android/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/devices/",
+      "expectedUrl": "https://clashtizi.sbs/devices/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/devices/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/devices/ios/",
+      "expectedUrl": "https://clashtizi.sbs/devices/ios/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/devices/ios/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/devices/linux/",
+      "expectedUrl": "https://clashtizi.sbs/devices/linux/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/devices/linux/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/devices/macos/",
+      "expectedUrl": "https://clashtizi.sbs/devices/macos/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/devices/macos/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/devices/multiple-devices/",
+      "expectedUrl": "https://clashtizi.sbs/devices/multiple-devices/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/devices/multiple-devices/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/devices/router/",
+      "expectedUrl": "https://clashtizi.sbs/devices/router/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/devices/router/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/devices/windows/",
+      "expectedUrl": "https://clashtizi.sbs/devices/windows/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/devices/windows/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/diagnostics/config-import/",
+      "expectedUrl": "https://clashtizi.sbs/diagnostics/config-import/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/diagnostics/config-import/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/diagnostics/device-limit/",
+      "expectedUrl": "https://clashtizi.sbs/diagnostics/device-limit/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/diagnostics/device-limit/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/diagnostics/dns/",
+      "expectedUrl": "https://clashtizi.sbs/diagnostics/dns/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/diagnostics/dns/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/diagnostics/",
+      "expectedUrl": "https://clashtizi.sbs/diagnostics/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/diagnostics/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/diagnostics/network/",
+      "expectedUrl": "https://clashtizi.sbs/diagnostics/network/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/diagnostics/network/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/diagnostics/startup/",
+      "expectedUrl": "https://clashtizi.sbs/diagnostics/startup/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/diagnostics/startup/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/diagnostics/subscription-failed/",
+      "expectedUrl": "https://clashtizi.sbs/diagnostics/subscription-failed/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/diagnostics/subscription-failed/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/diagnostics/timeout/",
+      "expectedUrl": "https://clashtizi.sbs/diagnostics/timeout/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/diagnostics/timeout/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/disclaimer/",
+      "expectedUrl": "https://clashtizi.sbs/disclaimer/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/disclaimer/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/disclosure/",
+      "expectedUrl": "https://clashtizi.sbs/disclosure/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/disclosure/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/editorial-policy/",
+      "expectedUrl": "https://clashtizi.sbs/editorial-policy/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/editorial-policy/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/guides/beginners/",
+      "expectedUrl": "https://clashtizi.sbs/guides/beginners/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/guides/beginners/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/guides/dns/",
+      "expectedUrl": "https://clashtizi.sbs/guides/dns/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/guides/dns/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/guides/",
+      "expectedUrl": "https://clashtizi.sbs/guides/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/guides/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/guides/rules/",
+      "expectedUrl": "https://clashtizi.sbs/guides/rules/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/guides/rules/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/guides/subscription/",
+      "expectedUrl": "https://clashtizi.sbs/guides/subscription/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/guides/subscription/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/guides/tun/",
+      "expectedUrl": "https://clashtizi.sbs/guides/tun/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/guides/tun/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/",
+      "expectedUrl": "https://clashtizi.sbs/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/network/anytls/",
+      "expectedUrl": "https://clashtizi.sbs/network/anytls/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/network/anytls/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/network/hysteria2/",
+      "expectedUrl": "https://clashtizi.sbs/network/hysteria2/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/network/hysteria2/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/network/iepl/",
+      "expectedUrl": "https://clashtizi.sbs/network/iepl/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/network/iepl/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/network/",
+      "expectedUrl": "https://clashtizi.sbs/network/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/network/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/network/latency/",
+      "expectedUrl": "https://clashtizi.sbs/network/latency/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/network/latency/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/network/shadowsocks/",
+      "expectedUrl": "https://clashtizi.sbs/network/shadowsocks/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/network/shadowsocks/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/network/trojan/",
+      "expectedUrl": "https://clashtizi.sbs/network/trojan/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/network/trojan/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/network/vless/",
+      "expectedUrl": "https://clashtizi.sbs/network/vless/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/network/vless/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/network/vmess/",
+      "expectedUrl": "https://clashtizi.sbs/network/vmess/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/network/vmess/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/pricing/history/",
+      "expectedUrl": "https://clashtizi.sbs/pricing/history/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/pricing/history/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/pricing/",
+      "expectedUrl": "https://clashtizi.sbs/pricing/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/pricing/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/pricing/monthly/",
+      "expectedUrl": "https://clashtizi.sbs/pricing/monthly/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/pricing/monthly/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/pricing/one-time/",
+      "expectedUrl": "https://clashtizi.sbs/pricing/one-time/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/pricing/one-time/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/pricing/yearly/",
+      "expectedUrl": "https://clashtizi.sbs/pricing/yearly/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/pricing/yearly/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/privacy/",
+      "expectedUrl": "https://clashtizi.sbs/privacy/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/privacy/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/research/client-support/",
+      "expectedUrl": "https://clashtizi.sbs/research/client-support/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/research/client-support/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/research/",
+      "expectedUrl": "https://clashtizi.sbs/research/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/research/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/research/methodology/",
+      "expectedUrl": "https://clashtizi.sbs/research/methodology/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/research/methodology/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/research/performance/",
+      "expectedUrl": "https://clashtizi.sbs/research/performance/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/research/performance/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/research/subscription-rights/",
+      "expectedUrl": "https://clashtizi.sbs/research/subscription-rights/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/research/subscription-rights/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/resources/",
+      "expectedUrl": "https://clashtizi.sbs/resources/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/resources/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/risk/",
+      "expectedUrl": "https://clashtizi.sbs/risk/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/risk/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/risk/privacy/",
+      "expectedUrl": "https://clashtizi.sbs/risk/privacy/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/risk/privacy/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/risk/refund/",
+      "expectedUrl": "https://clashtizi.sbs/risk/refund/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/risk/refund/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/risk/subscription/",
+      "expectedUrl": "https://clashtizi.sbs/risk/subscription/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/risk/subscription/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/sitemap/",
+      "expectedUrl": "https://clashtizi.sbs/sitemap/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/sitemap/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/tools/brand-compare/",
+      "expectedUrl": "https://clashtizi.sbs/tools/brand-compare/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/tools/brand-compare/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/tools/client-selector/",
+      "expectedUrl": "https://clashtizi.sbs/tools/client-selector/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/tools/client-selector/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/tools/compatibility-check/",
+      "expectedUrl": "https://clashtizi.sbs/tools/compatibility-check/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/tools/compatibility-check/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/tools/",
+      "expectedUrl": "https://clashtizi.sbs/tools/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/tools/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/tools/multi-device/",
+      "expectedUrl": "https://clashtizi.sbs/tools/multi-device/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/tools/multi-device/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/tools/plan-matcher/",
+      "expectedUrl": "https://clashtizi.sbs/tools/plan-matcher/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/tools/plan-matcher/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/tools/prepurchase-checklist/",
+      "expectedUrl": "https://clashtizi.sbs/tools/prepurchase-checklist/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/tools/prepurchase-checklist/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/tools/short-drama-cost/",
+      "expectedUrl": "https://clashtizi.sbs/tools/short-drama-cost/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/tools/short-drama-cost/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/tools/speedtest-analyzer/",
+      "expectedUrl": "https://clashtizi.sbs/tools/speedtest-analyzer/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/tools/speedtest-analyzer/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    },
+    {
+      "path": "/tools/traffic-calculator/",
+      "expectedUrl": "https://clashtizi.sbs/tools/traffic-calculator/",
+      "robots": "index, follow",
+      "canonical": "https://clashtizi.sbs/tools/traffic-calculator/",
+      "inSitemap": true,
+      "status": "PASS",
+      "issues": []
+    }
+  ]
+}

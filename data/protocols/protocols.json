@@ -1,0 +1,56 @@
+[
+  {
+    "protocolId": "vless",
+    "name": "VLESS",
+    "slug": "vless",
+    "category": "代理协议",
+    "summary": "无状态轻量传输协议，本身不强制内置加密，通常配合TLS或REALITY等传输安全层使用。",
+    "clientNote": "主流Mihomo、Xray、sing-box内核均涉及支持，但具体传输组合（如REALITY、Vision）高度依赖客户端内核版本。",
+    "pitfall": "机场写明支持VLESS不等于一定能用旧版Clash，需核对内核是否升级到Mihomo及订阅模板是否兼容。"
+  },
+  {
+    "protocolId": "trojan",
+    "name": "Trojan",
+    "slug": "trojan",
+    "category": "代理协议",
+    "summary": "模仿标准TLS/HTTPS流量的代理协议，依赖有效TLS证书与密码鉴权。",
+    "clientNote": "Clash/Mihomo、Shadowrocket、Stash、v2rayN/NG、sing-box均广泛支持常见Trojan配置。",
+    "pitfall": "若域名证书过期、系统时间偏差过大或SNI配置错误，会表现为全部节点TLS握手超时。"
+  },
+  {
+    "protocolId": "shadowsocks",
+    "name": "Shadowsocks (SS)",
+    "slug": "shadowsocks",
+    "category": "代理协议",
+    "summary": "经典的轻量加密代理协议，配置简单、跨平台兼容面广，常见AEAD及SS-2022加密方式。",
+    "clientNote": "几乎所有主流第三方客户端都支持传统AEAD加密，但SS-2022需要较新的内核版本。",
+    "pitfall": "部分品牌测速截图显示Shadowsocks而宣传页写VLESS，往往源于不同订阅接口或历史节点差异。"
+  },
+  {
+    "protocolId": "vmess",
+    "name": "VMess",
+    "slug": "vmess",
+    "category": "代理协议",
+    "summary": "V2Ray生态早期核心协议，依赖UUID鉴权，支持多种底层传输方式。",
+    "clientNote": "v2rayN、v2rayNG、Mihomo、sing-box及Shadowrocket均支持标准VMess节点。",
+    "pitfall": "对客户端系统时间精度较敏感，时间偏移较大可能导致鉴权失败而看似节点超时。"
+  },
+  {
+    "protocolId": "hysteria2",
+    "name": "Hysteria 2",
+    "slug": "hysteria2",
+    "category": "代理协议",
+    "summary": "基于QUIC（UDP）的拥塞控制传输协议，在高丢包或高延迟链路上具有特定吞吐表现。",
+    "clientNote": "需要较新版本的Mihomo、sing-box、Shadowrocket、Stash等内核与客户端。",
+    "pitfall": "受运营商UDP QoS或路由器防火墙影响明显；若网络环境限速或屏蔽UDP，表现可能不如TCP协议。"
+  },
+  {
+    "protocolId": "anytls",
+    "name": "AnyTLS",
+    "slug": "anytls",
+    "category": "代理协议",
+    "summary": "较新的TLS代理协议，在部分最新节点与测试截图中可见（如光速云2026-08-19多协议测试截图）。",
+    "clientNote": "对客户端和内核版本要求较新，旧版Clash客户端可能无法解析对应订阅节点。",
+    "pitfall": "订阅里混入AnyTLS节点时，应确认所用客户端内核是否已升级支持，否则会出现节点列表缺失。"
+  }
+]

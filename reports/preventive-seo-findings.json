@@ -1,0 +1,58 @@
+[
+  {
+    "issueId": "ADV-001",
+    "severity": "P2",
+    "checkId": "EEAT-REVIEW-LEDGER",
+    "scope": "34/34 brands",
+    "url": "/brands/",
+    "file": "data/reviews/editorial-ledger.json",
+    "expected": "正式上线前核心商业页完成真实人工编辑签核",
+    "actual": "34 条品牌台账 reviewer/reviewedAt 当前均为空（未伪造签核）",
+    "status": "WARN",
+    "recommendedFix": "由真实编辑复核光速云及重点商业页后填入真实审核人与日期。",
+    "retest": "检查 editorial-ledger.json 状态变更与复审意见",
+    "rollback": "回退对应单文件修改即可"
+  },
+  {
+    "issueId": "ADV-002",
+    "severity": "P2",
+    "checkId": "EVID-MISSING",
+    "scope": "6 items",
+    "url": "/research/",
+    "file": "audit/missing-evidence.json",
+    "expected": "补齐 A 级安装实测、快狸一次性价格表与历史截图环境说明",
+    "actual": "当前记录 6 项缺失证据（含 0 条 A 级实测、MISS-03 快狸一次性价格表、MISS-05 无跨站样本、MISS-06 无 GSC/Bing）",
+    "status": "WARN",
+    "recommendedFix": "按优先级逐步补齐真实测试记录与品牌条款核实，严禁提前虚标。",
+    "retest": "复查 audit/missing-evidence.json 与 audit/compatibility-audit.json",
+    "rollback": "回退对应单文件修改即可"
+  },
+  {
+    "issueId": "ADV-003",
+    "severity": "P2",
+    "checkId": "EVID-CONFLICTS",
+    "scope": "5 open conflicts",
+    "url": "/research/",
+    "file": "audit/data-conflicts.json",
+    "expected": "解决待核实冲突项（E 级客户端与截图日期/域名打码）",
+    "actual": "待核实冲突：CONF-04, CONF-05, CONF-08, CONF-09, CONF-10",
+    "status": "WARN",
+    "recommendedFix": "联系品牌核实无忧链接/Firefly/Roxi，复核可信云底部日期及光速云 2026-08-19 截图归属。",
+    "retest": "更新 data-conflicts.json 状态并重建",
+    "rollback": "回退对应单文件修改即可"
+  },
+  {
+    "issueId": "ADV-004",
+    "severity": "P3",
+    "checkId": "SITEMAP-LASTMOD",
+    "scope": "134 URLs",
+    "url": "/sitemap.xml",
+    "file": "scripts/postbuild.mjs",
+    "expected": "Sitemap lastmod 反映各页面真实内容更新时间而非单次全量构建日期",
+    "actual": "全部 134 条 URL 的 lastmod 均为 2026-12-19（因单次全站生成重建）",
+    "status": "WARN",
+    "recommendedFix": "后续增量维护时从页面 frontmatter.updatedAt 或内容哈希变更记录读取真实 per-URL lastmod。",
+    "retest": "核对 sitemap.xml 中不同页面具备真实差异化 lastmod",
+    "rollback": "回退对应单文件修改即可"
+  }
+]

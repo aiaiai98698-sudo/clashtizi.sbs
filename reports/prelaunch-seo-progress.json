@@ -1,0 +1,26 @@
+{
+  "spec": "上线前搜索引擎 SEO/GEO/AEO 基础设施初始化 V6.0",
+  "project": "clash梯子 (clashtizi.sbs)",
+  "domain": "https://clashtizi.sbs",
+  "framework": "VitePress 1.6.4 + Vue 3 + TypeScript + Pagefind 1.6.0",
+  "stage": "awaiting-deployment",
+  "updatedAt": "2026-12-19",
+  "indexPolicy": {
+    "repoDefault": "INDEXABLE !== 'false' (production indexable by default per user permanent rule)",
+    "stagingVerified": "PASS (INDEXABLE=false -> Disallow: /, 0 sitemap URLs, 135/135 noindex, Pagefind intact)",
+    "productionCandidateVerified": "PASS (INDEXABLE=true -> Allow: /, 134 sitemap URLs, 134 index,follow + 404 noindex)"
+  },
+  "checks": {
+    "A_contentIntegrity": "PASS (52 expanded pillar/brand/client/tool monographs, Pagefind 54,890 words)",
+    "B_technicalSeoGeoAeo": "PASS (V2.0 score 93.5/100, 0 P0, 0 P1, 0 FAIL, 97 valid JSON-LD, 27/27 affiliate rel OK)",
+    "C_linksAndUx": "PASS (10,043 internal links, 0 broken, 0 orphans, 0 overflow on 1440px & 390px)",
+    "D_deployAndPlatforms": "local-ready / awaiting-deployment (Cloudflare Pages + Apache 2.4 configs ready; search consoles awaiting ownership verification after deploy)"
+  },
+  "externalActionsExecuted": false,
+  "pendingUserActions": [
+    "选择并执行正式部署（Cloudflare Pages 或 Apache 2.4 dist/）",
+    "配置真实 GSC / Bing / 百度 / 神马 所有权验证变量后重建",
+    "上线后完成真实 HTTPS/响应头/404 线上复测，再提交 sitemap.xml 与 IndexNow",
+    "补齐人工审核台账签核（editorial-ledger.json）与 A 级实测/冲突核实项"
+  ]
+}

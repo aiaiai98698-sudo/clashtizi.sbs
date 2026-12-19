@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-12-19",
+  "site": "https://clashtizi.sbs",
+  "sourcesRead": 9,
+  "sourcesTotal": 9,
+  "counts": {
+    "brands": 34,
+    "commercialFeatured": 15,
+    "historicalBrands": 4,
+    "rawPriceRows": 231,
+    "comparablePriceRows": 155,
+    "brandKeywords": 816,
+    "brandFaqs": 204,
+    "clients": 28,
+    "compatibilityRelations": 374,
+    "aiTools": 45,
+    "freeResources": 48,
+    "shortDramaTools": 40,
+    "shortDramaTopicFaqs": 20,
+    "shortDramaToolFaqs": 120,
+    "shortDramaKeywords": 480,
+    "speedtestEvidenceImages": 24,
+    "conflictsLogged": 11,
+    "missingEvidenceItems": 6
+  },
+  "clientFieldSnapshot": {
+    "clashMentionedBrands": [
+      "光速云",
+      "快狸",
+      "小明 Cloud"
+    ],
+    "nativeOnlyBrands": [
+      "隐形人",
+      "灵猫网络",
+      "SOGO云",
+      "闪跃",
+      "全球云"
+    ],
+    "conflictBrands": [
+      "无忧链接",
+      "Firefly"
+    ],
+    "caveat": "仅代表资料字段覆盖情况，不代表市场上仅上述品牌支持Clash。"
+  },
+  "anomalies": []
+}

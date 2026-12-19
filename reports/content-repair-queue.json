@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-12-19",
+  "note": "已有 52 个核心专题/重点品牌/高频客户端/工具页面完成深度扩写；其余记录仅作事实补齐与后续按需扩展队列，严禁无依据注水。",
+  "items": [
+    {
+      "id": "CRQ-01",
+      "scope": "remaining_28_brand_profiles",
+      "priority": "P2",
+      "reason": "除光速云（万字旗舰）及暮光加速/飞猫云/微风网络/快狸/小明 Cloud 外，其余 28 家品牌仍为基础结构化档案",
+      "blocker": "需核验最新在售状态、官网入口与真实订阅条款（MISS-01）",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "CRQ-02",
+      "scope": "kuaili_one_time_pricing",
+      "priority": "P2",
+      "reason": "快狸 Clash/Shadowrocket 仅限一次性订阅，缺少一次性价格表与额度细则（MISS-03）",
+      "blocker": "需取得官方最新一次性套餐表",
+      "status": "awaiting_input"
+    },
+    {
+      "id": "CRQ-03",
+      "scope": "remaining_15_client_profiles",
+      "priority": "P3",
+      "reason": "已完成 13 款主力客户端深度档案（含 8 款万字级），其余 15 款小众/分支平台端为基础档案",
+      "blocker": "可按 GSC 上线后真实查询需求增量扩写",
+      "status": "backlog"
+    },
+    {
+      "id": "CRQ-04",
+      "scope": "cross_site_dedup",
+      "priority": "P2",
+      "reason": "跨站查重当前为 NOT_RUN（MISS-05）",
+      "blocker": "需用户明确授权提供已上线旧站正文样本",
+      "status": "awaiting_input"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "question": "FlClash 官方 GitHub 仓库现在到底是 chen08209/FlClash 还是 concord-net/FlClash？",
+    "answer": "依据本站资料库 SRC-05 于 2026-12-09 的入口核查，原仓库地址 chen08209/FlClash 访问时已重定向跳转至 concord-net/FlClash。旧地址仅保留用于识别早期教程，实际下载安装包前应确认浏览器最终落地在跳转后的官方 Release 页面，并核对校验值，避免误入同名仿冒 fork 仓库。"
+  },
+  {
+    "question": "FlClash 支持 iPhone 或 iPad（iOS/iPadOS）吗？",
+    "answer": "不支持。依据本站 clients.json（SRC-05）档案记录，FlClash 覆盖的 4 个平台为 Windows、Android、macOS 与 Linux，不包含 iOS/iPadOS。如果主力设备包含 iPhone 或 iPad 并希望尽量延续 Mihomo 与 YAML 规则思路，可以优先对比五平台覆盖的 Clash Mi，或了解 Apple 生态内的 Shadowrocket 与 Stash。"
+  },
+  {
+    "question": "FlClash 和 Clash Verge Rev、Clash Mi 的核心区别是什么？",
+    "answer": "三者在代理思路上都围绕 ClashMeta/Mihomo 与 YAML 配置生态展开，但平台覆盖和定位不同：FlClash 面向 Windows、Android、macOS、Linux 四平台统一体验（基于 ClashMeta）；Clash Verge Rev 专注 Windows、macOS、Linux 三大桌面端，更偏向桌面工作台与配置调优；Clash Mi 则覆盖包含 iOS/iPadOS 在内的五类平台，主打轻量统一 Mihomo/YAML 体验。"
+  },
+  {
+    "question": "FlClash 和 Hiddify、Karing 相比该怎么选？",
+    "answer": "核心差异在于内核路线与订阅格式习惯。FlClash 面向 ClashMeta/Mihomo 与 YAML 订阅，适合已有 Clash 规则或机场明确提供 Clash 订阅的四平台用户；Hiddify（资料列 Xray、sing-box）与 Karing（sing-box，与 Clash Mi 同属 KaringX 组织）覆盖五类平台，更适合 sing-box 配置体系或多协议链接混合导入场景。具体性能表现取决于设备、规则集规模与网络环境，不能一概而论。"
+  },
+  {
+    "question": "Android 手机安装 FlClash 应该选择哪个 ABI 的 APK？",
+    "answer": "近几年的绝大多数主流 Android 智能手机和平板应优先选择 arm64-v8a；只有确认系统本身为纯 32 位的老旧手机或低配电视盒子才选 armeabi-v7a；x86_64 仅用于模拟器或 x86 设备。若无法确认设备架构，可选择体积更大但兼容性兜底的 universal 通用包。有电脑时可用 adb shell getprop ro.product.cpu.abilist 只读确认真实架构。"
+  },
+  {
+    "question": "FlClash 订阅更新成功但节点列表为空怎么排查？",
+    "answer": "首先在本地用纯文本编辑器查看拉取下来的配置文件（勿上传到公开网页），确认是否为包含 proxies: 区块的合法 YAML；如果返回的是 Base64 字符串或网页验证页，说明订阅接口格式不对，需更换机场提供的 Clash/Mihomo 专用链接。其次检查订阅中是否包含较新的协议（如 AnyTLS 或 VLESS/REALITY），旧内核版本可能无法解析而静默丢弃节点。"
+  },
+  {
+    "question": "为什么开启自定义覆写规则后 FlClash 报错或规则不生效？",
+    "answer": "常见原因有三类：一是 YAML 缩进错误（混用 Tab 制表符而非半角空格）或重复键名；二是覆写里硬编码引用了上游订阅并不存在的策略组名称（如机场叫“主选择”而脚本写死“Proxy”）；三是规则顺序把新增域名放在了兜底 MATCH 规则之后导致永远无法命中。排查时先关闭全部覆写用原始订阅最小化测试，定位后再逐段还原。"
+  },
+  {
+    "question": "桌面端用 FlClash 应该选系统代理还是 TUN 模式？",
+    "answer": "日常网页浏览和轻度办公建议优先从系统代理起步，它无需管理员/root 权限，排查也更直观。如果你需要让终端 CLI（如 git、curl、包管理器）、非代理感知桌面软件或 UDP 流量也按规则接管，再启用 TUN 虚拟网卡模式，但务必确保已绕过 192.168.0.0/16、10.0.0.0/8 等局域网私网网段与 .local 域名，避免影响 NAS、打印机与容器通信。"
+  },
+  {
+    "question": "FlClash 在 Android 锁屏后自动断开，怎么设置后台保活？",
+    "answer": "这通常源于 Android Doze 休眠与国产定制 ROM 后台查杀，而非节点故障。建议逐项完成：将电池/省电策略改为无限制或允许完全后台行为、开启自启动与关联启动、在多任务界面将卡片加锁、保留前台常驻通知权限（Android 13/14+ 尤其关键），并排查系统“私密 DNS”是否与连接切换冲突。"
+  },
+  {
+    "question": "资料库中是不是只有 3 家机场能配合 FlClash 使用？",
+    "answer": "不是。在 34 家收录品牌中，“客户端字段明确提及 Clash”的 3 家（光速云、小明 Cloud、快狸）仅代表现有资料字段覆盖情况，绝不代表市场上仅这 3 家支持 Clash。面向 FlClash 的兼容矩阵中，光速云与小明 Cloud 为 C 级；快狸为 D 级且 Clash/Shadowrocket 仅限一次性订阅，普通月付不可判支持；另有 4 家提及第三方订阅但未点名软件，以及 16 家现行 G 级待核实品牌。"
+  },
+  {
+    "question": "隐形人、灵猫网络、SOGO云、闪跃、全球云、无忧链接、Firefly 可以导入 FlClash 吗？",
+    "answer": "隐形人、灵猫网络、SOGO云、闪跃、全球云这 5 家均为 F 级，资料明确说明采用专属客户端登录且不提供订阅链接，不能导入 FlClash。无忧链接与 Firefly 为 E 级，原始正文与汇总/宣传描述存在冲突，在得到服务商明确书面确认前同样不能按支持 FlClash 下单。"
+  },
+  {
+    "question": "把 FlClash 的订阅链接放进云盘或公开 Gist 实现四设备同步安全吗？",
+    "answer": "不安全，强烈不建议。订阅链接中的 token 等同于可消耗流量的账号凭证，一旦公开或被第三方抓取，不仅会被盗刷流量，还可能触发多地并发风控导致封号。跨设备只应同步已完全脱敏的覆写规则片段与直连域名列表；真实订阅 URL 须通过端到端加密密码管理器或本地局域网安全传输，如怀疑泄露应立即在机场控制台重置订阅地址。"
+  }
+]

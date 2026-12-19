@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Windows 11 高通骁龙（ARM64）笔记本可以直接装 x64 版代理客户端吗？",
+    "answer": "虽然 Windows 11 的仿真层有时能打开 x64 界面，但不建议混装。涉及 Wintun 虚拟网卡驱动、TUN 模式和高吞吐加密转发时，跨架构仿真会带来明显性能损耗甚至驱动加载失败。建议优先核对官方 GitHub Release 是否提供原生 arm64/aarch64 安装包。"
+  },
+  {
+    "question": "Clash Verge Rev 或桌面客户端打开后白屏、闪退或报错缺 DLL 怎么办？",
+    "answer": "多数情况下是缺少系统运行库。基于 Tauri/WebView 的软件需核对 Microsoft Edge WebView2 Runtime（常青版）与 VC++ 2015–2022 Redistributable；.NET 形态客户端（如部分 v2rayN 发行版）需核对对应 .NET Desktop Runtime。请务必仅从微软官方渠道安装对应架构（x64/ARM64）的运行库，不要下载来路不明的单体 DLL。"
+  },
+  {
+    "question": "为什么 Windows 开了系统代理，浏览器正常，但 PowerShell/Git/curl 却超时？",
+    "answer": "因为 Windows 的 WinINET 系统代理（注册表 ProxyServer）主要覆盖 Edge/Chrome 等遵循系统代理的图形应用，而终端里的 Git、curl、npm、pip 默认读取环境变量 HTTP_PROXY/HTTPS_PROXY/ALL_PROXY。解决方法是在终端显式指向本地混合端口，或者在没有企业 VPN 冲突的前提下改用 TUN 模式。"
+  },
+  {
+    "question": "开启 TUN 虚拟网卡后公司 VPN 或 WSL2 断网，该如何排查与避免？",
+    "answer": "TUN 改写默认路由表后，极易与 WireGuard/OpenVPN/Cisco AnyConnect/EasyConnect 等企业 VPN 发生网段抢占或路由回环，WSL2 默认 NAT 模式也会受防火墙策略影响。办公时段建议切回系统代理并将公司内网网段与域名加入绕过列表；若必须用 TUN，需将 VPN 网关和私有网段设为直连排除。"
+  },
+  {
+    "question": "从旧版 Clash for Windows 迁移到 Clash Verge Rev 等 Mihomo 客户端要注意什么？",
+    "answer": "迁移前必须先备份旧配置目录中的 YAML 与规则文件，并在 CFW 里关闭系统代理、TUN 与 Uninstall Service。CFW 专属的 Parsers/Mixin 语法不会自动兼容 Mihomo 新端，需改写为目标客户端的覆写（Merge/Script）功能；同时建议从机场重新拉取支持 VLESS/Hysteria 2/AnyTLS 的新订阅链接。"
+  },
+  {
+    "question": "Windows Defender 把代理核心文件报毒拦截了，应该直接关闭实时防护吗？",
+    "answer": "绝对不要永久关闭 Windows Defender 实时防护。Go/Rust 编写的代理核心常触发启发式误报，但仍必须遵守“先验真伪、再小范围排除”原则：先核对官方仓库地址（注意 FlClash 跳转与 Clash Party 更名）及 SHA-256 哈希，确认完全一致后再仅对该软件独立安装目录添加排除项。"
+  },
+  {
+    "question": "Windows 上 Clash Verge Rev、v2rayN、FlClash 和 Karing 该怎么选？",
+    "answer": "资料库中 10 款 Windows 客户端均为 open_source_or_free_check，没有统一的性能排名，选择取决于配置生态与设备组合：已有 Clash YAML 订阅优先看 Clash Verge Rev、Clash Party 或 FlClash（跨 Win/macOS/Linux/Android）；需要 Xray/sing-box 多核心节点管理看 v2rayN；想用同一套界面覆盖包含 iOS 在内的五大平台可对比 Karing、Hiddify 或 Clash Mi。"
+  },
+  {
+    "question": "买了光速云、小明 Cloud 或快狸，是不是都能直接导入 Windows 版 Clash Verge Rev？",
+    "answer": "不能一概而论。三家中仅光速云（C 级）与小明 Cloud（C 级）在资料字段中明确提及 Clash（且仍需核实具体套餐与 OS 版本），而快狸被评为 D 级——原资料明确写明 Clash 与 Shadowrocket 仅限一次性订阅，当前清单无对应一次性价格表，普通月付/年付不可判定支持。另提醒：这 3 家仅代表当前资料字段覆盖情况，不代表市场上仅这 3 家支持 Clash。"
+  },
+  {
+    "question": "为什么 Windows 电脑蓝屏或异常关机重启后，完全上不了网了？",
+    "answer": "这是非正常退出导致的系统代理残留（注册表 ProxyEnable 仍为 1，但后台本地代理端口已无人监听）。修复方法非常简单：打开 Windows“设置 → 网络和 Internet → 代理”，手动关闭“使用代理服务器”，或重新启动并正常退出一次代理客户端即可恢复。"
+  },
+  {
+    "question": "如何排查 Windows 代理时的 IPv6 旁路绕过与 DNS 泄漏？",
+    "answer": "首先检查浏览器（Chrome/Edge）是否开启了“使用安全 DNS (DoH)”绕过本地代理；其次使用 ipconfig /all 与 route print 查看系统是否拥有公网 IPv6 默认路由而代理内核未接管 IPv6；遇到修改后仍解析旧 IP，可在终端运行 ipconfig /flushdns 并检查 netsh winhttp show proxy 是否残留旧代理。"
+  },
+  {
+    "question": "校园网或酒店 Wi-Fi 连上后打不开认证网页怎么办？",
+    "answer": "常见原因是代理软件设置了开机自启并直接开启了系统代理或 TUN，导致未认证时的认证页域名被劫持或错误应答。正确操作顺序是：先彻底退出代理或关闭 TUN/系统代理 → 完成校园网 802.1X 或网页认证并确认可访问国内网站 → 再重新开启代理。"
+  },
+  {
+    "question": "隐形人、SOGO云、全球云等 F 级品牌能不能用 Windows 上的第三方 Clash 客户端？",
+    "answer": "按本站当前资料字段审计，隐形人、灵猫网络、SOGO云、闪跃、全球云共 5 家均属 F 级，原文明确记载为专属/自研客户端且不提供订阅链接。若你的核心需求是在 Windows 上使用 Clash Verge Rev、v2rayN 或 FlClash 等第三方通用客户端，应直接排除这些仅提供专属端的方案。"
+  }
+]

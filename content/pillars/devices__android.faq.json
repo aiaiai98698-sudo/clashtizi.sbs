@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Android 下载 APK 时应该选 arm64-v8a、armeabi-v7a 还是 universal？",
+    "answer": "近几年的绝大多数主流智能手机和平板都应优先选择 arm64-v8a，体积适中且原生性能最好；极少数老旧 32 位手机或低配 32 位系统的电视盒子需要 armeabi-v7a；x86_64 仅用于模拟器或 ChromeOS 等 x86 设备。如果不确定目标设备架构，可选体积更大但兼容性最省心的 universal 通用包。有电脑时可用 adb shell getprop ro.product.cpu.abilist 确认真实 ABI。"
+  },
+  {
+    "question": "NekoBox for Android 还能从 Google Play 下载使用吗？",
+    "answer": "强烈不建议。依据本站 SRC-05 记录，原开源项目 MatsuriDayo/NekoBoxForAndroid 已于 2026-11-21 归档（停止维护），并且原资料记录了其同名 Google Play 版本被第三方控制的警告。现有用户建议导出或重新获取官方订阅链接后，尽快迁移至仍在维护的 v2rayNG、FlClash、CMFA、Hiddify、Karing 或 SFA。"
+  },
+  {
+    "question": "为什么 Android 上不能同时开启代理客户端和公司 VPN 或 Tailscale？",
+    "answer": "因为 Android 普通无 Root 环境统一通过 android.net.VpnService 建立隧道，而系统在单个用户空间内强制限制同一时刻只能存在 1 个活跃 VPN 槽位。后启动的 VPN 应用会自动顶掉先前的连接。常见处理方式是按场景手动切换、将广告拦截等规则整合进代理客户端本身，或将部分需求迁移至家庭软路由网关。"
+  },
+  {
+    "question": "小米、华为、OPPO、三星手机锁屏后代理总是自动断开怎么办？",
+    "answer": "这通常是 Android Doze 休眠叠加国产定制 ROM 后台查杀导致，而不一定是节点故障。应对方法包括：将客户端电池/省电策略改为无限制或允许完全后台行为、开启自启动与关联启动、在最近任务界面将卡片加锁、保留客户端前台常驻通知权限（Android 14+ 尤其重要），并排查“睡眠待机优化”或“深度休眠未使用应用”列表。"
+  },
+  {
+    "question": "怎么核对 Clash Meta for Android（CMFA）和 v2rayNG 是不是官方正版 APK？",
+    "answer": "首先核对官方 GitHub 仓库地址（CMFA 为 MetaCubeX/ClashMetaForAndroid，官方资料记录包名为 com.github.metacubex.clash.meta；v2rayNG 为 2dust/v2rayNG，注意勿与桌面端 v2rayN 混同）。其次可在下载后用 shasum -a 256 比对官方 Release 校验值，并用 apksigner verify --print-certs 检查新旧版本签名指纹是否一致；远离任何第三方“破解版/整合版”下载站。"
+  },
+  {
+    "question": "FlClash 官方 GitHub 仓库打不开或跳转了怎么办？",
+    "answer": "依据本站 SRC-05 于 2026-12-09 的入口核查，FlClash 原仓库 chen08209/FlClash 已跳转至 concord-net/FlClash。保留对旧地址的识别仅用于阅读早期教程，实际获取安卓 APK 应以跳转后的官方仓库 Release 页面为准，不要在搜索引擎里随便下载同名 fork 项目。"
+  },
+  {
+    "question": "Android 的“私密 DNS（Private DNS）”会不会导致代理分流失效或无法上网？",
+    "answer": "会。当你在 Android 系统设置里手动填写海外 DoT 主机名（如 dns.google）时，连接代理前可能连 DNS 解析本身都失败，导致整机显示无网络；而在已连接状态下，853 端口的私密 DNS 也可能绕过客户端的 Fake-IP 或分流 DNS 劫持。排查奇怪的解析失败或时通时断时，建议先将系统私密 DNS 临时设为“关闭”再重连对照测试。"
+  },
+  {
+    "question": "开启分应用代理时，白名单模式和黑名单模式该怎么选？",
+    "answer": "绝大多数日常用户更适合从白名单模式起步（仅勾选需要走代理的海外 App、浏览器及必要的 Google Play 服务框架），这样银行、政务、外卖、打车和国内视频 App 完全不受影响，也最省流量和电量。如果你依赖大量海外工具与跨应用跳转，再考虑黑名单模式，同时务必勾选绕过银行与敏感应用，并确认已开启“绕过局域网”以保护投屏和 NAS。"
+  },
+  {
+    "question": "为什么手机开了代理后再开 Wi-Fi 热点，连热点的电脑和平板还是没有走代理？",
+    "answer": "这是 Android 的默认网络路由限制：普通 Wi-Fi 热点流量走内核转发路径，默认不会自动进入手机本机的 VpnService 虚拟隧道。因此不要指望单靠开启系统热点就能把手机 VPN 分享给电脑、电视或游戏机。多设备共享应改为各自安装对应客户端，或在路由器端部署 OpenWrt 等网关方案。"
+  },
+  {
+    "question": "从 Wi-Fi 走到 5G 蜂窝网络时，为什么钥匙图标还在却刷不出网页？",
+    "answer": "切换网络导致出口 IP、网关与 MTU 变化，原有的 TCP 长连接或 QUIC/Hysteria 2 会话可能处于半开假死状态；此外部分运营商 5G 网络对 UDP 存在限速或干扰。可先等待 10–15 秒看是否自动重连，若无响应则短暂切换一次代理开关；如果在 5G 下仅 Hysteria 2 不稳，建议改测同品牌的 TCP 协议节点（如 VLESS/Trojan/Shadowsocks）。"
+  },
+  {
+    "question": "资料库中的 34 家机场是不是只有 3 家能在安卓上用 Clash？",
+    "answer": "不是。资料库中“客户端字段明确提及 Clash”的 3 家（光速云、快狸、小明 Cloud）仅代表现有原始资料字段覆盖情况，绝不代表市场上仅这 3 家支持 Clash。另有多家 C 级品牌提及第三方订阅但未点名软件，以及 16 家现行 G 级待核实品牌。此外需特别注意：快狸为 D 级，Clash/Shadowrocket 仅限一次性订阅，普通月付不可判支持。"
+  },
+  {
+    "question": "隐形人、灵猫网络、SOGO云、闪跃、全球云可以在安卓上用 FlClash 或 v2rayNG 导入吗？",
+    "answer": "依据当前资料核对，这 5 家品牌均为 F 级，资料明确说明采用专属客户端登录且不提供第三方订阅链接，因此不能直接导入 FlClash、CMFA、v2rayNG、Karing 或 SFA。在安卓上选用这些品牌前，应重点核查其官方自有 APK 的获取来源安全性、CPU ABI 匹配情况、更新记录以及在自身手机 ROM 上的后台保活表现。"
+  }
+]

@@ -1,0 +1,261 @@
+[
+  {
+    "page": "devices/index.html",
+    "exists": true,
+    "totalChars": 19982,
+    "cjkChars": 10602,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "devices/windows/index.html",
+    "exists": true,
+    "totalChars": 19312,
+    "cjkChars": 10465,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "devices/macos/index.html",
+    "exists": true,
+    "totalChars": 20704,
+    "cjkChars": 10948,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "devices/android/index.html",
+    "exists": true,
+    "totalChars": 18600,
+    "cjkChars": 10641,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "devices/ios/index.html",
+    "exists": true,
+    "totalChars": 18540,
+    "cjkChars": 11200,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "devices/linux/index.html",
+    "exists": true,
+    "totalChars": 21150,
+    "cjkChars": 10737,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "devices/router/index.html",
+    "exists": true,
+    "totalChars": 20624,
+    "cjkChars": 12969,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "devices/multiple-devices/index.html",
+    "exists": true,
+    "totalChars": 17805,
+    "cjkChars": 10979,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "clients/index.html",
+    "exists": true,
+    "totalChars": 22593,
+    "cjkChars": 11970,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "clients/clash-verge-rev/index.html",
+    "exists": true,
+    "totalChars": 21114,
+    "cjkChars": 10898,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "clients/flclash/index.html",
+    "exists": true,
+    "totalChars": 22559,
+    "cjkChars": 12776,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "clients/clash-mi/index.html",
+    "exists": true,
+    "totalChars": 20312,
+    "cjkChars": 11438,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "clients/v2rayn/index.html",
+    "exists": true,
+    "totalChars": 22058,
+    "cjkChars": 12834,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "clients/v2rayng/index.html",
+    "exists": true,
+    "totalChars": 18826,
+    "cjkChars": 10731,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "clients/shadowrocket/index.html",
+    "exists": true,
+    "totalChars": 20791,
+    "cjkChars": 13177,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "clients/openclash/index.html",
+    "exists": true,
+    "totalChars": 20675,
+    "cjkChars": 11427,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "brands/index.html",
+    "exists": true,
+    "totalChars": 16249,
+    "cjkChars": 10594,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "brands/guangsuyun/index.html",
+    "exists": true,
+    "totalChars": 17200,
+    "cjkChars": 10313,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "compatibility/index.html",
+    "exists": true,
+    "totalChars": 8761,
+    "cjkChars": 5140,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "pricing/index.html",
+    "exists": true,
+    "totalChars": 8225,
+    "cjkChars": 5620,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "research/index.html",
+    "exists": true,
+    "totalChars": 7422,
+    "cjkChars": 4170,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "research/performance/index.html",
+    "exists": true,
+    "totalChars": 8174,
+    "cjkChars": 4091,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "diagnostics/index.html",
+    "exists": true,
+    "totalChars": 7643,
+    "cjkChars": 5190,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "diagnostics/subscription-failed/index.html",
+    "exists": true,
+    "totalChars": 5875,
+    "cjkChars": 3864,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "diagnostics/timeout/index.html",
+    "exists": true,
+    "totalChars": 5273,
+    "cjkChars": 3736,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "guides/index.html",
+    "exists": true,
+    "totalChars": 5252,
+    "cjkChars": 3820,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "network/index.html",
+    "exists": true,
+    "totalChars": 5848,
+    "cjkChars": 3808,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "risk/index.html",
+    "exists": true,
+    "totalChars": 5150,
+    "cjkChars": 3975,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "tools/index.html",
+    "exists": true,
+    "totalChars": 2996,
+    "cjkChars": 2499,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "tools/compatibility-check/index.html",
+    "exists": true,
+    "totalChars": 3556,
+    "cjkChars": 2146,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "tools/client-selector/index.html",
+    "exists": true,
+    "totalChars": 3760,
+    "cjkChars": 1862,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "tools/brand-compare/index.html",
+    "exists": true,
+    "totalChars": 3156,
+    "cjkChars": 2311,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "tools/plan-matcher/index.html",
+    "exists": true,
+    "totalChars": 3226,
+    "cjkChars": 2329,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "tools/traffic-calculator/index.html",
+    "exists": true,
+    "totalChars": 2802,
+    "cjkChars": 1848,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "ai/index.html",
+    "exists": true,
+    "totalChars": 5529,
+    "cjkChars": 3679,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "ai/short-drama/index.html",
+    "exists": true,
+    "totalChars": 7145,
+    "cjkChars": 5247,
+    "hasFaqJsonLd": true
+  },
+  {
+    "page": "resources/index.html",
+    "exists": true,
+    "totalChars": 6564,
+    "cjkChars": 4375,
+    "hasFaqJsonLd": true
+  }
+]
